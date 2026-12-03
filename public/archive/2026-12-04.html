@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>US Stock 2 AI — 2026-12-04</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>body{font-family:system-ui,-apple-system,sans-serif;}table{border-collapse:collapse;}</style>
+</head>
+<body class="bg-gray-950 text-gray-100 min-h-screen">
+<div class="max-w-5xl mx-auto px-4 py-8">
+
+  <!-- Header -->
+  <h1 class="text-3xl font-bold mb-1">US Stock 2 🤖 AI — Summary Report</h1>
+  <p class="text-gray-400 mb-2">最後更新: 2026-12-04</p>
+  
+  <div class="mb-4">
+    <label class="text-sm text-gray-400 mr-2">📜 歷史記錄:</label>
+    <select onchange="document.location.href=this.value? '../archive/'+this.value+'.html': '../report.html'" class="bg-gray-800 text-gray-100 border border-gray-600 rounded px-3 py-1.5 text-sm">
+      <option value="">最新數據</option>
+<option value="2026-12-03">2026/12/03</option>
+<option value="2026-12-02">2026/12/02</option>
+<option value="2026-12-01">2026/12/01</option>
+<option value="2026-11-28">2026/11/28</option>
+<option value="2026-11-27">2026/11/27</option>
+<option value="2026-11-26">2026/11/26</option>
+<option value="2026-11-25">2026/11/25</option>
+<option value="2026-11-24">2026/11/24</option>
+<option value="2026-11-22">2026/11/22</option>
+<option value="2026-11-21">2026/11/21</option>
+<option value="2026-11-20">2026/11/20</option>
+<option value="2026-11-19">2026/11/19</option>
+<option value="2026-11-18">2026/11/18</option>
+<option value="2026-11-17">2026/11/17</option>
+<option value="2026-11-15">2026/11/15</option>
+<option value="2026-11-14">2026/11/14</option>
+<option value="2026-11-13">2026/11/13</option>
+<option value="2026-11-12">2026/11/12</option>
+<option value="2026-11-11">2026/11/11</option>
+<option value="2026-11-10">2026/11/10</option>
+<option value="2026-11-08">2026/11/08</option>
+<option value="2026-11-07">2026/11/07</option>
+<option value="2026-11-06">2026/11/06</option>
+<option value="2026-11-05">2026/11/05</option>
+<option value="2026-11-04">2026/11/04</option>
+<option value="2026-11-03">2026/11/03</option>
+<option value="2026-11-01">2026/11/01</option>
+<option value="2026-10-31">2026/10/31</option>
+<option value="2026-10-30">2026/10/30</option>
+<option value="2026-10-29">2026/10/29</option>
+<option value="2026-10-28">2026/10/28</option>
+<option value="2026-10-27">2026/10/27</option>
+<option value="2026-10-25">2026/10/25</option>
+<option value="2026-10-24">2026/10/24</option>
+<option value="2026-10-23">2026/10/23</option>
+<option value="2026-10-22">2026/10/22</option>
+<option value="2026-10-21">2026/10/21</option>
+<option value="2026-10-20">2026/10/20</option>
+<option value="2026-10-18">2026/10/18</option>
+<option value="2026-10-17">2026/10/17</option>
+<option value="2026-10-16">2026/10/16</option>
+<option value="2026-10-15">2026/10/15</option>
+<option value="2026-10-14">2026/10/14</option>
+<option value="2026-10-13">2026/10/13</option>
+<option value="2026-10-11">2026/10/11</option>
+<option value="2026-10-10">2026/10/10</option>
+<option value="2026-10-09">2026/10/09</option>
+<option value="2026-10-08">2026/10/08</option>
+<option value="2026-10-07">2026/10/07</option>
+<option value="2026-10-06">2026/10/06</option>
+<option value="2026-10-04">2026/10/04</option>
+<option value="2026-10-03">2026/10/03</option>
+<option value="2026-10-02">2026/10/02</option>
+<option value="2026-10-01">2026/10/01</option>
+<option value="2026-09-30">2026/09/30</option>
+<option value="2026-09-29">2026/09/29</option>
+<option value="2026-09-27">2026/09/27</option>
+<option value="2026-09-26">2026/09/26</option>
+<option value="2026-09-25">2026/09/25</option>
+<option value="2026-09-24">2026/09/24</option>
+<option value="2026-09-23">2026/09/23</option>
+<option value="2026-09-22">2026/09/22</option>
+<option value="2026-09-20">2026/09/20</option>
+<option value="2026-09-19">2026/09/19</option>
+<option value="2026-09-18">2026/09/18</option>
+<option value="2026-09-17">2026/09/17</option>
+<option value="2026-09-16">2026/09/16</option>
+<option value="2026-09-15">2026/09/15</option>
+<option value="2026-09-13">2026/09/13</option>
+<option value="2026-09-12">2026/09/12</option>
+<option value="2026-09-11">2026/09/11</option>
+<option value="2026-09-10">2026/09/10</option>
+<option value="2026-09-09">2026/09/09</option>
+<option value="2026-09-08">2026/09/08</option>
+<option value="2026-09-06">2026/09/06</option>
+<option value="2026-09-05">2026/09/05</option>
+<option value="2026-09-04">2026/09/04</option>
+<option value="2026-09-03">2026/09/03</option>
+<option value="2026-09-02">2026/09/02</option>
+<option value="2026-09-01">2026/09/01</option>
+<option value="2026-08-30">2026/08/30</option>
+<option value="2026-08-29">2026/08/29</option>
+<option value="2026-08-28">2026/08/28</option>
+<option value="2026-08-27">2026/08/27</option>
+<option value="2026-08-26">2026/08/26</option>
+<option value="2026-08-25">2026/08/25</option>
+<option value="2026-08-23">2026/08/23</option>
+<option value="2026-08-22">2026/08/22</option>
+<option value="2026-08-21">2026/08/21</option>
+<option value="2026-08-20">2026/08/20</option>
+<option value="2026-08-19">2026/08/19</option>
+<option value="2026-08-18">2026/08/18</option>
+<option value="2026-08-16">2026/08/16</option>
+<option value="2026-08-15">2026/08/15</option>
+<option value="2026-08-14">2026/08/14</option>
+<option value="2026-08-13">2026/08/13</option>
+
+    </select>
+  </div>
+
+  <!-- Market Indices -->
+  <h2 class="text-xl font-semibold mb-3">🇺🇸 US Market Indices</h2>
+  <table class="w-full mb-6 text-sm border border-gray-700 rounded-lg overflow-hidden">
+    <thead class="bg-gray-800">
+      <tr><th class="px-4 py-2 text-left">指數</th><th class="px-4 py-2 text-right">Value</th><th class="px-4 py-2 text-right">Change</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="px-4 py-2 font-semibold">S&P 500</td><td class="px-4 py-2 text-right">7,405.98</td><td class="px-4 py-2 text-right" style="color:#22c55e">▲ +4.72 (+0.06%)</td></tr>
+<tr><td class="px-4 py-2 font-semibold">Nasdaq</td><td class="px-4 py-2 text-right">24,773.02</td><td class="px-4 py-2 text-right" style="color:#22c55e">▲ +84.01 (+0.34%)</td></tr>
+<tr><td class="px-4 py-2 font-semibold">Dow Jones</td><td class="px-4 py-2 text-right">51,156.87</td><td class="px-4 py-2 text-right" style="color:#ef4444">▼ -100.45 (-0.20%)</td></tr>
+
+    </tbody>
+  </table>
+
+  <!-- Tracked Stocks -->
+  <h2 class="text-xl font-semibold mb-3">📈 Tracked Stocks (22 tickers)</h2>
+  <table class="w-full mb-6 text-sm border border-gray-700 rounded-lg overflow-hidden">
+    <thead class="bg-gray-800">
+      <tr>
+        <th class="px-3 py-2 text-left">Ticker</th>
+        <th class="px-3 py-2 text-left">Company</th>
+        <th class="px-3 py-2 text-right">Price (USD)</th>
+        <th class="px-3 py-2 text-right">Today Chg %</th>
+        <th class="px-3 py-2 text-right">10-Day Chg %</th>
+        <th class="px-3 py-2 text-center">AI 建議</th>
+      </tr>
+    </thead>
+    <tbody class="divide-y divide-gray-800">
+      <tr><td class="px-3 py-2 font-mono">QQQ</td><td class="px-3 py-2">Invesco QQQ Trust</td><td class="px-3 py-2 text-right">672.16</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +0.89%</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +4.20%</td><td class="px-3 py-2 text-center font-semibold" style="color:#22c55e">買入</td></tr>
+<tr><td class="px-3 py-2 font-mono">VOO</td><td class="px-3 py-2">Vanguard S&P 500 ETF</td><td class="px-3 py-2 text-right">679.48</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +0.05%</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +3.26%</td><td class="px-3 py-2 text-center font-semibold" style="color:#22c55e">買入</td></tr>
+<tr><td class="px-3 py-2 font-mono">AMD</td><td class="px-3 py-2">Advanced Micro Devices, Inc.</td><td class="px-3 py-2 text-right">490.43</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +7.14%</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +0.25%</td><td class="px-3 py-2 text-center font-semibold" style="color:#22c55e">買入</td></tr>
+<tr><td class="px-3 py-2 font-mono">ANT</td><td class="px-3 py-2">Anthropic, PBC</td><td class="px-3 py-2 text-right">121.04</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +8.28%</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +24.57%</td><td class="px-3 py-2 text-center font-semibold" style="color:#22c55e">買入</td></tr>
+<tr><td class="px-3 py-2 font-mono">CRWD</td><td class="px-3 py-2">CrowdStrike Holdings, Inc.</td><td class="px-3 py-2 text-right">271.62</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +13.53%</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +11.57%</td><td class="px-3 py-2 text-center font-semibold" style="color:#22c55e">買入</td></tr>
+<tr><td class="px-3 py-2 font-mono">GOOGL</td><td class="px-3 py-2">Alphabet Inc.</td><td class="px-3 py-2 text-right">291.71</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +0.03%</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +6.99%</td><td class="px-3 py-2 text-center font-semibold" style="color:#22c55e">買入</td></tr>
+<tr><td class="px-3 py-2 font-mono">INTC</td><td class="px-3 py-2">Intel Corporation</td><td class="px-3 py-2 text-right">63.06</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +4.23%</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +13.17%</td><td class="px-3 py-2 text-center font-semibold" style="color:#22c55e">買入</td></tr>
+<tr><td class="px-3 py-2 font-mono">META</td><td class="px-3 py-2">Meta Platforms, Inc.</td><td class="px-3 py-2 text-right">627.51</td><td class="px-3 py-2 text-right" style="color:#ef4444">▼ -2.91%</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +5.25%</td><td class="px-3 py-2 text-center font-semibold" style="color:#22c55e">買入</td></tr>
+<tr><td class="px-3 py-2 font-mono">MRVL</td><td class="px-3 py-2">Marvell Technology, Inc.</td><td class="px-3 py-2 text-right">161.45</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +4.89%</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +16.60%</td><td class="px-3 py-2 text-center font-semibold" style="color:#22c55e">買入</td></tr>
+<tr><td class="px-3 py-2 font-mono">MU</td><td class="px-3 py-2">Micron Technology, Inc.</td><td class="px-3 py-2 text-right">761.10</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +5.78%</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +10.23%</td><td class="px-3 py-2 text-center font-semibold" style="color:#22c55e">買入</td></tr>
+<tr><td class="px-3 py-2 font-mono">PANW</td><td class="px-3 py-2">Palo Alto Networks, Inc.</td><td class="px-3 py-2 text-right">461.91</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +14.17%</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +27.69%</td><td class="px-3 py-2 text-center font-semibold" style="color:#22c55e">買入</td></tr>
+<tr><td class="px-3 py-2 font-mono">SNOW</td><td class="px-3 py-2">Snowflake Inc.</td><td class="px-3 py-2 text-right">283.61</td><td class="px-3 py-2 text-right" style="color:#ef4444">▼ -5.07%</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +5.59%</td><td class="px-3 py-2 text-center font-semibold" style="color:#22c55e">買入</td></tr>
+<tr><td class="px-3 py-2 font-mono">TSLA</td><td class="px-3 py-2">Tesla, Inc.</td><td class="px-3 py-2 text-right">424.76</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +0.04%</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +13.45%</td><td class="px-3 py-2 text-center font-semibold" style="color:#22c55e">買入</td></tr>
+<tr><td class="px-3 py-2 font-mono">AMZN</td><td class="px-3 py-2">Amazon.com, Inc.</td><td class="px-3 py-2 text-right">258.78</td><td class="px-3 py-2 text-right" style="color:#ef4444">▼ -1.41%</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +0.55%</td><td class="px-3 py-2 text-center font-semibold" style="color:#f59e0b">持有</td></tr>
+<tr><td class="px-3 py-2 font-mono">AVGO</td><td class="px-3 py-2">Broadcom Inc.</td><td class="px-3 py-2 text-right">344.08</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +1.09%</td><td class="px-3 py-2 text-right" style="color:#ef4444">▼ -0.74%</td><td class="px-3 py-2 text-center font-semibold" style="color:#f59e0b">持有</td></tr>
+<tr><td class="px-3 py-2 font-mono">MSTR</td><td class="px-3 py-2">Strategy Inc</td><td class="px-3 py-2 text-right">70.96</td><td class="px-3 py-2 text-right" style="color:#ef4444">▼ -15.49%</td><td class="px-3 py-2 text-right" style="color:#ef4444">▼ -17.61%</td><td class="px-3 py-2 text-center font-semibold" style="color:#f59e0b">持有</td></tr>
+<tr><td class="px-3 py-2 font-mono">NVDA</td><td class="px-3 py-2">NVIDIA Corporation</td><td class="px-3 py-2 text-right">150.57</td><td class="px-3 py-2 text-right" style="color:#ef4444">▼ -0.76%</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +3.31%</td><td class="px-3 py-2 text-center font-semibold" style="color:#f59e0b">持有</td></tr>
+<tr><td class="px-3 py-2 font-mono">AAPL</td><td class="px-3 py-2">Apple Inc.</td><td class="px-3 py-2 text-right">346.85</td><td class="px-3 py-2 text-right" style="color:#ef4444">▼ -1.17%</td><td class="px-3 py-2 text-right" style="color:#ef4444">▼ -0.68%</td><td class="px-3 py-2 text-center font-semibold" style="color:#ef4444">賣出</td></tr>
+<tr><td class="px-3 py-2 font-mono">GOOG</td><td class="px-3 py-2">Alphabet Inc.</td><td class="px-3 py-2 text-right">287.74</td><td class="px-3 py-2 text-right" style="color:#ef4444">▼ -0.26%</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +6.17%</td><td class="px-3 py-2 text-center font-semibold" style="color:#ef4444">賣出</td></tr>
+<tr><td class="px-3 py-2 font-mono">MSFT</td><td class="px-3 py-2">Microsoft Corporation</td><td class="px-3 py-2 text-right">467.11</td><td class="px-3 py-2 text-right" style="color:#ef4444">▼ -1.98%</td><td class="px-3 py-2 text-right" style="color:#ef4444">▼ -6.26%</td><td class="px-3 py-2 text-center font-semibold" style="color:#ef4444">賣出</td></tr>
+<tr><td class="px-3 py-2 font-mono">SNDK</td><td class="px-3 py-2">Sandisk Corporation</td><td class="px-3 py-2 text-right">101.12</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +7.13%</td><td class="px-3 py-2 text-right" style="color:#ef4444">▼ -13.71%</td><td class="px-3 py-2 text-center font-semibold" style="color:#ef4444">賣出</td></tr>
+<tr><td class="px-3 py-2 font-mono">SPCX</td><td class="px-3 py-2">Space Exploration Technologies Corp.</td><td class="px-3 py-2 text-right">138.74</td><td class="px-3 py-2 text-right" style="color:#ef4444">▼ -0.81%</td><td class="px-3 py-2 text-right" style="color:#22c55e">▲ +0.22%</td><td class="px-3 py-2 text-center font-semibold" style="color:#ef4444">賣出</td></tr>
+
+    </tbody>
+  </table>
+
+  <!-- Today Highlights -->
+  <h2 class="text-xl font-semibold mb-3">🔑 Key Highlights</h2>
+  <div class="bg-gray-900 rounded-lg p-5 mb-4 border border-gray-700">
+    <h3 class="text-lg font-semibold mb-3">📅 Today</h3>
+    <ul class="space-y-1 text-sm">
+      <li><b>大市:</b> S&P 500 +4.72 (+0.06%), Nasdaq +84.01 (+0.34%), Dow -100.45 (-0.20%)</li>
+      <li><b class="text-green-400">今日最強:</b> Palo Alto Networks, Inc. (PANW) +14.17%, CrowdStrike Holdings, Inc. (CRWD) +13.53%, Anthropic, PBC (ANT) +8.28%</li>
+      <li><b class="text-red-400">今日最弱:</b> Strategy Inc (MSTR) -15.49%, Snowflake Inc. (SNOW) -5.07%, Meta Platforms, Inc. (META) -2.91%</li>
+      <li><b>升跌比:</b> 13 升 9 跌</li>
+      <li><b>AI 分佈:</b> 買入 13 檔 · 賣出 5 檔 · 持有 4 檔</li>
+    </ul>
+  </div>
+
+  <!-- 10-Day Highlights -->
+  <div class="bg-gray-900 rounded-lg p-5 mb-4 border border-gray-700">
+    <h3 class="text-lg font-semibold mb-3">📊 10-Day Standouts</h3>
+    <ul class="space-y-1 text-sm">
+      <li><b class="text-green-400">Biggest gainer:</b> Palo Alto Networks, Inc. (PANW) ▲ +27.69% → $461.91</li>
+      <li><b class="text-green-400">Runner-up:</b> Anthropic, PBC (ANT) ▲ +24.57% → $121.04</li>
+      <li><b class="text-red-400">Biggest loser:</b> Strategy Inc (MSTR) ▼ -17.61% → $70.96</li>
+    </ul>
+  </div>
+
+  <!-- AI Signals -->
+  <div class="bg-gray-900 rounded-lg p-5 mb-4 border border-gray-700">
+    <h3 class="text-lg font-semibold mb-3">🤖 AI Signals</h3>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+      <div><b class="text-green-400">Buy (13):</b> Invesco QQQ Trust (QQQ), Vanguard S&P 500 ETF (VOO), Advanced Micro Devices, Inc. (AMD), Anthropic, PBC (ANT), CrowdStrike Holdings, Inc. (CRWD), Alphabet Inc. (GOOGL), Intel Corporation (INTC), Meta Platforms, Inc. (META), Marvell Technology, Inc. (MRVL), Micron Technology, Inc. (MU), Palo Alto Networks, Inc. (PANW), Snowflake Inc. (SNOW), Tesla, Inc. (TSLA)</div>
+      <div><b class="text-red-400">Sell (5):</b> Apple Inc. (AAPL), Alphabet Inc. (GOOG), Microsoft Corporation (MSFT), Sandisk Corporation (SNDK), Space Exploration Technologies Corp. (SPCX)</div>
+    </div>
+  </div>
+
+  <!-- AI 5-Day Predictions -->
+  <h2 class="text-xl font-semibold mb-3">🔮 AI 預測（未來5日）</h2>
+  <div class="bg-gray-900 rounded-lg p-5 mb-4 border border-gray-700 overflow-x-auto">
+    <p class="text-sm text-gray-400 mb-3">基於 OpenRouter AI 模型對未來5個交易日的收盤價預測，與今日收盤價比較計算預期變動幅度。</p>
+    <table class="w-full text-sm border border-gray-700 rounded-lg overflow-hidden" style="border-collapse:collapse">
+      <thead class="bg-gray-800">
+        <tr>
+          <th class="px-2 py-2 text-left">Ticker</th>
+          <th class="px-2 py-2 text-right">現價</th>
+          <th class="px-2 py-2 text-right">12/04</th>
+<th class="px-2 py-2 text-right">12/07</th>
+<th class="px-2 py-2 text-right">12/08</th>
+<th class="px-2 py-2 text-right">12/09</th>
+<th class="px-2 py-2 text-right">12/10</th>
+
+          <th class="px-2 py-2 text-right">5日預期</th>
+          <th class="px-2 py-2 text-right">區間高/低</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-gray-800">
+        <tr><td class="px-2 py-2 font-mono"><span style="color:#22c55e">●</span> QQQ</td><td class="px-2 py-2 text-right">672.16</td><td class="px-2 py-2 text-right text-gray-300">613.38</td>
+<td class="px-2 py-2 text-right text-gray-300">636.01</td>
+<td class="px-2 py-2 text-right text-gray-300">688.99</td>
+<td class="px-2 py-2 text-right text-gray-300">684.50</td>
+<td class="px-2 py-2 text-right text-gray-300">696.68</td>
+<td class="px-2 py-2 text-right"><span style="color:#22c55e">▲ +3.65%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++3.65%</span> / <span style="color:#ef4444">-8.74%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#22c55e">●</span> VOO</td><td class="px-2 py-2 text-right">679.48</td><td class="px-2 py-2 text-right text-gray-300">656.68</td>
+<td class="px-2 py-2 text-right text-gray-300">657.75</td>
+<td class="px-2 py-2 text-right text-gray-300">703.18</td>
+<td class="px-2 py-2 text-right text-gray-300">697.86</td>
+<td class="px-2 py-2 text-right text-gray-300">701.64</td>
+<td class="px-2 py-2 text-right"><span style="color:#22c55e">▲ +3.26%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++3.49%</span> / <span style="color:#ef4444">-3.36%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#22c55e">●</span> AMD</td><td class="px-2 py-2 text-right">490.43</td><td class="px-2 py-2 text-right text-gray-300">359.89</td>
+<td class="px-2 py-2 text-right text-gray-300">339.84</td>
+<td class="px-2 py-2 text-right text-gray-300">559.80</td>
+<td class="px-2 py-2 text-right text-gray-300">396.80</td>
+<td class="px-2 py-2 text-right text-gray-300">572.93</td>
+<td class="px-2 py-2 text-right"><span style="color:#22c55e">▲ +16.82%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++16.82%</span> / <span style="color:#ef4444">-30.71%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#22c55e">●</span> ANT</td><td class="px-2 py-2 text-right">121.04</td><td class="px-2 py-2 text-right text-gray-300">86.50</td>
+<td class="px-2 py-2 text-right text-gray-300">204.80</td>
+<td class="px-2 py-2 text-right text-gray-300">123.20</td>
+<td class="px-2 py-2 text-right text-gray-300">115.00</td>
+<td class="px-2 py-2 text-right text-gray-300">145.34</td>
+<td class="px-2 py-2 text-right"><span style="color:#22c55e">▲ +20.08%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++69.20%</span> / <span style="color:#ef4444">-28.54%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#22c55e">●</span> CRWD</td><td class="px-2 py-2 text-right">271.62</td><td class="px-2 py-2 text-right text-gray-300">285.23</td>
+<td class="px-2 py-2 text-right text-gray-300">298.84</td>
+<td class="px-2 py-2 text-right text-gray-300">312.45</td>
+<td class="px-2 py-2 text-right text-gray-300">326.06</td>
+<td class="px-2 py-2 text-right text-gray-300">339.67</td>
+<td class="px-2 py-2 text-right"><span style="color:#22c55e">▲ +25.05%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++25.05%</span> / <span style="color:#22c55e">+5.01%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#22c55e">●</span> GOOGL</td><td class="px-2 py-2 text-right">291.71</td><td class="px-2 py-2 text-right text-gray-300">267.80</td>
+<td class="px-2 py-2 text-right text-gray-300">322.80</td>
+<td class="px-2 py-2 text-right text-gray-300">329.19</td>
+<td class="px-2 py-2 text-right text-gray-300">304.70</td>
+<td class="px-2 py-2 text-right text-gray-300">308.30</td>
+<td class="px-2 py-2 text-right"><span style="color:#22c55e">▲ +5.69%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++12.85%</span> / <span style="color:#ef4444">-8.20%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#22c55e">●</span> INTC</td><td class="px-2 py-2 text-right">63.06</td><td class="px-2 py-2 text-right text-gray-300">60.40</td>
+<td class="px-2 py-2 text-right text-gray-300">55.10</td>
+<td class="px-2 py-2 text-right text-gray-300">62.89</td>
+<td class="px-2 py-2 text-right text-gray-300">64.66</td>
+<td class="px-2 py-2 text-right text-gray-300">67.14</td>
+<td class="px-2 py-2 text-right"><span style="color:#22c55e">▲ +6.47%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++6.47%</span> / <span style="color:#ef4444">-12.62%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#22c55e">●</span> META</td><td class="px-2 py-2 text-right">627.51</td><td class="px-2 py-2 text-right text-gray-300">644.00</td>
+<td class="px-2 py-2 text-right text-gray-300">663.15</td>
+<td class="px-2 py-2 text-right text-gray-300">669.87</td>
+<td class="px-2 py-2 text-right text-gray-300">676.59</td>
+<td class="px-2 py-2 text-right text-gray-300">687.65</td>
+<td class="px-2 py-2 text-right"><span style="color:#22c55e">▲ +9.58%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++9.58%</span> / <span style="color:#22c55e">+2.63%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#22c55e">●</span> MRVL</td><td class="px-2 py-2 text-right">161.45</td><td class="px-2 py-2 text-right text-gray-300">156.90</td>
+<td class="px-2 py-2 text-right text-gray-300">158.50</td>
+<td class="px-2 py-2 text-right text-gray-300">160.10</td>
+<td class="px-2 py-2 text-right text-gray-300">161.80</td>
+<td class="px-2 py-2 text-right text-gray-300">189.00</td>
+<td class="px-2 py-2 text-right"><span style="color:#22c55e">▲ +17.06%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++17.06%</span> / <span style="color:#ef4444">-2.82%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#22c55e">●</span> MU</td><td class="px-2 py-2 text-right">761.10</td><td class="px-2 py-2 text-right text-gray-300">534.15</td>
+<td class="px-2 py-2 text-right text-gray-300">594.69</td>
+<td class="px-2 py-2 text-right text-gray-300">931.58</td>
+<td class="px-2 py-2 text-right text-gray-300">676.52</td>
+<td class="px-2 py-2 text-right text-gray-300">855.57</td>
+<td class="px-2 py-2 text-right"><span style="color:#22c55e">▲ +12.41%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++22.40%</span> / <span style="color:#ef4444">-29.82%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#22c55e">●</span> PANW</td><td class="px-2 py-2 text-right">461.91</td><td class="px-2 py-2 text-right text-gray-300">464.23</td>
+<td class="px-2 py-2 text-right text-gray-300">483.32</td>
+<td class="px-2 py-2 text-right text-gray-300">502.42</td>
+<td class="px-2 py-2 text-right text-gray-300">521.51</td>
+<td class="px-2 py-2 text-right text-gray-300">540.60</td>
+<td class="px-2 py-2 text-right"><span style="color:#22c55e">▲ +17.04%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++17.04%</span> / <span style="color:#22c55e">+0.50%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#22c55e">●</span> SNOW</td><td class="px-2 py-2 text-right">283.61</td><td class="px-2 py-2 text-right text-gray-300">285.44</td>
+<td class="px-2 py-2 text-right text-gray-300">287.27</td>
+<td class="px-2 py-2 text-right text-gray-300">289.10</td>
+<td class="px-2 py-2 text-right text-gray-300">290.93</td>
+<td class="px-2 py-2 text-right text-gray-300">292.76</td>
+<td class="px-2 py-2 text-right"><span style="color:#22c55e">▲ +3.23%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++3.23%</span> / <span style="color:#22c55e">+0.65%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#22c55e">●</span> TSLA</td><td class="px-2 py-2 text-right">424.76</td><td class="px-2 py-2 text-right text-gray-300">385.63</td>
+<td class="px-2 py-2 text-right text-gray-300">421.50</td>
+<td class="px-2 py-2 text-right text-gray-300">448.20</td>
+<td class="px-2 py-2 text-right text-gray-300">454.85</td>
+<td class="px-2 py-2 text-right text-gray-300">454.50</td>
+<td class="px-2 py-2 text-right"><span style="color:#22c55e">▲ +7.00%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++7.08%</span> / <span style="color:#ef4444">-9.21%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#f59e0b">●</span> AMZN</td><td class="px-2 py-2 text-right">258.78</td><td class="px-2 py-2 text-right text-gray-300">245.59</td>
+<td class="px-2 py-2 text-right text-gray-300">281.84</td>
+<td class="px-2 py-2 text-right text-gray-300">252.95</td>
+<td class="px-2 py-2 text-right text-gray-300">268.90</td>
+<td class="px-2 py-2 text-right text-gray-300">261.40</td>
+<td class="px-2 py-2 text-right"><span style="color:#22c55e">▲ +1.01%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++8.91%</span> / <span style="color:#ef4444">-5.10%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#f59e0b">●</span> AVGO</td><td class="px-2 py-2 text-right">344.08</td><td class="px-2 py-2 text-right text-gray-300">284.89</td>
+<td class="px-2 py-2 text-right text-gray-300">384.10</td>
+<td class="px-2 py-2 text-right text-gray-300">410.21</td>
+<td class="px-2 py-2 text-right text-gray-300">343.90</td>
+<td class="px-2 py-2 text-right text-gray-300">342.10</td>
+<td class="px-2 py-2 text-right"><span style="color:#ef4444">▼ -0.58%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++19.22%</span> / <span style="color:#ef4444">-17.20%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#f59e0b">●</span> NVDA</td><td class="px-2 py-2 text-right">150.57</td><td class="px-2 py-2 text-right text-gray-300">143.79</td>
+<td class="px-2 py-2 text-right text-gray-300">162.85</td>
+<td class="px-2 py-2 text-right text-gray-300">150.20</td>
+<td class="px-2 py-2 text-right text-gray-300">151.40</td>
+<td class="px-2 py-2 text-right text-gray-300">150.00</td>
+<td class="px-2 py-2 text-right"><span style="color:#ef4444">▼ -0.38%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++8.16%</span> / <span style="color:#ef4444">-4.50%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#ef4444">●</span> AAPL</td><td class="px-2 py-2 text-right">346.85</td><td class="px-2 py-2 text-right text-gray-300">354.21</td>
+<td class="px-2 py-2 text-right text-gray-300">357.44</td>
+<td class="px-2 py-2 text-right text-gray-300">351.50</td>
+<td class="px-2 py-2 text-right text-gray-300">356.80</td>
+<td class="px-2 py-2 text-right text-gray-300">336.20</td>
+<td class="px-2 py-2 text-right"><span style="color:#ef4444">▼ -3.07%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++3.05%</span> / <span style="color:#ef4444">-3.07%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#ef4444">●</span> GOOG</td><td class="px-2 py-2 text-right">287.74</td><td class="px-2 py-2 text-right text-gray-300">261.32</td>
+<td class="px-2 py-2 text-right text-gray-300">305.04</td>
+<td class="px-2 py-2 text-right text-gray-300">307.16</td>
+<td class="px-2 py-2 text-right text-gray-300">276.80</td>
+<td class="px-2 py-2 text-right text-gray-300">285.49</td>
+<td class="px-2 py-2 text-right"><span style="color:#ef4444">▼ -0.78%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++6.75%</span> / <span style="color:#ef4444">-9.18%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#ef4444">●</span> MSFT</td><td class="px-2 py-2 text-right">467.11</td><td class="px-2 py-2 text-right text-gray-300">468.22</td>
+<td class="px-2 py-2 text-right text-gray-300">471.50</td>
+<td class="px-2 py-2 text-right text-gray-300">468.98</td>
+<td class="px-2 py-2 text-right text-gray-300">465.40</td>
+<td class="px-2 py-2 text-right text-gray-300">434.94</td>
+<td class="px-2 py-2 text-right"><span style="color:#ef4444">▼ -6.89%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++0.94%</span> / <span style="color:#ef4444">-6.89%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#ef4444">●</span> SNDK</td><td class="px-2 py-2 text-right">101.12</td><td class="px-2 py-2 text-right text-gray-300">51.94</td>
+<td class="px-2 py-2 text-right text-gray-300">76.46</td>
+<td class="px-2 py-2 text-right text-gray-300">73.30</td>
+<td class="px-2 py-2 text-right text-gray-300">90.67</td>
+<td class="px-2 py-2 text-right text-gray-300">69.72</td>
+<td class="px-2 py-2 text-right"><span style="color:#ef4444">▼ -31.05%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#ef4444">+-10.33%</span> / <span style="color:#ef4444">-48.64%</span></td></tr>
+<tr><td class="px-2 py-2 font-mono"><span style="color:#ef4444">●</span> SPCX</td><td class="px-2 py-2 text-right">138.74</td><td class="px-2 py-2 text-right text-gray-300">121.01</td>
+<td class="px-2 py-2 text-right text-gray-300">135.50</td>
+<td class="px-2 py-2 text-right text-gray-300">134.00</td>
+<td class="px-2 py-2 text-right text-gray-300">141.80</td>
+<td class="px-2 py-2 text-right text-gray-300">142.71</td>
+<td class="px-2 py-2 text-right"><span style="color:#22c55e">▲ +2.86%</span></td><td class="px-2 py-2 text-right text-xs"><span style="color:#22c55e">++2.86%</span> / <span style="color:#ef4444">-12.78%</span></td></tr>
+
+      </tbody>
+    </table>
+  </div>
+
+  <!-- AI Prediction Highlights -->
+  <div class="bg-gray-900 rounded-lg p-5 mb-4 border border-gray-700">
+    <h3 class="text-lg font-semibold mb-3">📊 AI 預測精選</h3>
+    <ul class="space-y-1 text-sm">
+      <li><b class="text-green-400">預期升幅最大:</b> CrowdStrike Holdings, Inc. (CRWD) ▲ +25.05% → $339.67</li>
+      <li><b class="text-red-400">預期跌幅最大:</b> Sandisk Corporation (SNDK) ▼ -31.05% → $69.72</li>
+      <li><b>預期波動最大:</b> Anthropic, PBC (ANT) — 區間 -28.54% ~ +69.20%</li>
+      <li><b>預期最穩定:</b> Snowflake Inc. (SNOW) — 區間 +0.65% ~ +3.23%</li>
+    </ul>
+  </div>
+
+  <!-- Footer -->
+  <p class="text-xs text-gray-500 mt-8 text-center">
+    數據來源：Yahoo Finance · AI 預測：OpenRouter · 僅供參考，不構成投資建議
+  </p>
+
+</div>
+</body>
+</html>
