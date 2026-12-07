@@ -1,0 +1,2582 @@
+{
+  "generatedAt": "2026-12-07 22:26:39",
+  "generatedDate": "2026-12-07",
+  "generatedTime": "22:00",
+  "stockCount": 22,
+  "stocks": [
+    {
+      "code": "QQQ",
+      "symbol": "QQQ",
+      "name": "Invesco QQQ Trust",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 651.03,
+          "open": 655.98,
+          "high": 657.53,
+          "low": 641.95,
+          "volume": 85330800,
+          "volumeM": "85.33M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 638.1,
+          "open": 640.04,
+          "high": 648.0,
+          "low": 631.15,
+          "volume": 57682100,
+          "volumeM": "57.68M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 633.93,
+          "open": 617.1,
+          "high": 634.89,
+          "low": 607.74,
+          "volume": 81996700,
+          "volumeM": "82.0M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 650.99,
+          "open": 645.72,
+          "high": 651.34,
+          "low": 636.72,
+          "volume": 35503700,
+          "volumeM": "35.5M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 658.15,
+          "open": 655.79,
+          "high": 661.76,
+          "low": 653.39,
+          "volume": 50402600,
+          "volumeM": "50.4M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 670.01,
+          "open": 661.38,
+          "high": 671.01,
+          "low": 659.5,
+          "volume": 50007400,
+          "volumeM": "50.01M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 666.26,
+          "open": 665.46,
+          "high": 669.61,
+          "low": 662.01,
+          "volume": 37640400,
+          "volumeM": "37.64M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 672.16,
+          "open": 663.53,
+          "high": 675.47,
+          "low": 663.42,
+          "volume": 39673300,
+          "volumeM": "39.67M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 654.41,
+          "open": 660.76,
+          "high": 663.93,
+          "low": 652.06,
+          "volume": 53018200,
+          "volumeM": "53.02M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 644.16,
+          "open": 646.8,
+          "high": 648.66,
+          "low": 641.28,
+          "volume": 38927518,
+          "volumeM": "38.93M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "VOO",
+      "symbol": "VOO",
+      "name": "Vanguard S&P 500 ETF",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 663.91,
+          "open": 665.92,
+          "high": 669.17,
+          "low": 655.87,
+          "volume": 16835200,
+          "volumeM": "16.84M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 660.71,
+          "open": 657.39,
+          "high": 662.71,
+          "low": 654.61,
+          "volume": 15184300,
+          "volumeM": "15.18M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 658.87,
+          "open": 646.35,
+          "high": 660.37,
+          "low": 639.26,
+          "volume": 14595800,
+          "volumeM": "14.6M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 669.79,
+          "open": 667.3,
+          "high": 670.25,
+          "low": 661.53,
+          "volume": 5002400,
+          "volumeM": "5.0M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 672.84,
+          "open": 672.8,
+          "high": 676.3,
+          "low": 669.93,
+          "volume": 9554600,
+          "volumeM": "9.55M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 679.33,
+          "open": 676.18,
+          "high": 680.45,
+          "low": 674.2,
+          "volume": 14150000,
+          "volumeM": "14.15M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 679.17,
+          "open": 678.33,
+          "high": 681.44,
+          "low": 677.29,
+          "volume": 18074200,
+          "volumeM": "18.07M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 679.48,
+          "open": 673.89,
+          "high": 680.91,
+          "low": 673.84,
+          "volume": 6071100,
+          "volumeM": "6.07M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 669.37,
+          "open": 674.89,
+          "high": 676.71,
+          "low": 667.06,
+          "volume": 6966800,
+          "volumeM": "6.97M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 662.89,
+          "open": 666.25,
+          "high": 666.99,
+          "low": 660.86,
+          "volume": 11257730,
+          "volumeM": "11.26M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "AAPL",
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 349.08,
+          "open": 347.87,
+          "high": 352.6,
+          "low": 345.44,
+          "volume": 58588700,
+          "volumeM": "58.59M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 354.07,
+          "open": 348.06,
+          "high": 354.4,
+          "low": 345.88,
+          "volume": 41270400,
+          "volumeM": "41.27M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 355.58,
+          "open": 353.48,
+          "high": 356.75,
+          "low": 345.13,
+          "volume": 54285300,
+          "volumeM": "54.29M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 358.54,
+          "open": 358.21,
+          "high": 359.5,
+          "low": 355.64,
+          "volume": 22683900,
+          "volumeM": "22.68M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 354.0,
+          "open": 359.05,
+          "high": 359.44,
+          "low": 352.11,
+          "volume": 62214900,
+          "volumeM": "62.21M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 351.19,
+          "open": 350.99,
+          "high": 351.72,
+          "low": 348.45,
+          "volume": 38480700,
+          "volumeM": "38.48M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 350.95,
+          "open": 352.07,
+          "high": 352.31,
+          "low": 349.46,
+          "volume": 30797300,
+          "volumeM": "30.8M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 346.85,
+          "open": 349.49,
+          "high": 349.49,
+          "low": 343.72,
+          "volume": 33543900,
+          "volumeM": "33.54M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 345.87,
+          "open": 349.76,
+          "high": 350.92,
+          "low": 344.27,
+          "volume": 34364000,
+          "volumeM": "34.36M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 349.46,
+          "open": 348.82,
+          "high": 352.16,
+          "low": 345.33,
+          "volume": 29904146,
+          "volumeM": "29.9M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "AMD",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 453.46,
+          "open": 476.92,
+          "high": 477.75,
+          "low": 432.01,
+          "volume": 54000600,
+          "volumeM": "54.0M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 413.27,
+          "open": 425.13,
+          "high": 428.87,
+          "low": 396.01,
+          "volume": 46230400,
+          "volumeM": "46.23M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 406.03,
+          "open": 382.89,
+          "high": 407.77,
+          "low": 370.4,
+          "volume": 51632000,
+          "volumeM": "51.63M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 424.54,
+          "open": 420.27,
+          "high": 426.88,
+          "low": 398.59,
+          "volume": 22329200,
+          "volumeM": "22.33M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 427.78,
+          "open": 434.29,
+          "high": 437.32,
+          "low": 426.47,
+          "volume": 28664100,
+          "volumeM": "28.66M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 463.7,
+          "open": 438.97,
+          "high": 467.66,
+          "low": 434.68,
+          "volume": 29855700,
+          "volumeM": "29.86M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 457.75,
+          "open": 453.95,
+          "high": 469.64,
+          "low": 452.08,
+          "volume": 23123900,
+          "volumeM": "23.12M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 490.43,
+          "open": 465.13,
+          "high": 492.77,
+          "low": 464.72,
+          "volume": 28221400,
+          "volumeM": "28.22M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 451.14,
+          "open": 465.19,
+          "high": 466.0,
+          "low": 441.35,
+          "volume": 34571500,
+          "volumeM": "34.57M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 428.69,
+          "open": 425.36,
+          "high": 431.97,
+          "low": 417.72,
+          "volume": 21884812,
+          "volumeM": "21.88M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "AMZN",
+      "symbol": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 255.39,
+          "open": 260.26,
+          "high": 262.48,
+          "low": 251.25,
+          "volume": 53277400,
+          "volumeM": "53.28M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 252.29,
+          "open": 252.29,
+          "high": 255.56,
+          "low": 250.53,
+          "volume": 33920700,
+          "volumeM": "33.92M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 244.43,
+          "open": 243.13,
+          "high": 246.56,
+          "low": 235.96,
+          "volume": 62479500,
+          "volumeM": "62.48M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 254.12,
+          "open": 250.45,
+          "high": 255.28,
+          "low": 248.45,
+          "volume": 27263100,
+          "volumeM": "27.26M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 258.74,
+          "open": 256.69,
+          "high": 261.19,
+          "low": 255.63,
+          "volume": 45768400,
+          "volumeM": "45.77M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 262.48,
+          "open": 254.2,
+          "high": 262.96,
+          "low": 251.11,
+          "volume": 56756400,
+          "volumeM": "56.76M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 262.47,
+          "open": 264.95,
+          "high": 267.0,
+          "low": 260.89,
+          "volume": 56888500,
+          "volumeM": "56.89M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 258.78,
+          "open": 258.13,
+          "high": 260.96,
+          "low": 255.18,
+          "volume": 34739100,
+          "volumeM": "34.74M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 254.52,
+          "open": 255.93,
+          "high": 259.43,
+          "low": 252.33,
+          "volume": 37632700,
+          "volumeM": "37.63M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 255.26,
+          "open": 256.05,
+          "high": 257.84,
+          "low": 254.15,
+          "volume": 28862864,
+          "volumeM": "28.86M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "ANT",
+      "symbol": "ANT",
+      "name": "Anthropic, PBC",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 87.64,
+          "open": 93.65,
+          "high": 94.24,
+          "low": 84.61,
+          "volume": 254101700,
+          "volumeM": "254.1M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 81.91,
+          "open": 83.4,
+          "high": 83.49,
+          "low": 75.61,
+          "volume": 313046200,
+          "volumeM": "313.05M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 82.79,
+          "open": 77.93,
+          "high": 85.92,
+          "low": 73.85,
+          "volume": 293740400,
+          "volumeM": "293.74M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 91.88,
+          "open": 84.99,
+          "high": 93.39,
+          "low": 84.51,
+          "volume": 143747700,
+          "volumeM": "143.75M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 106.45,
+          "open": 96.62,
+          "high": 109.0,
+          "low": 95.66,
+          "volume": 378657600,
+          "volumeM": "378.66M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 110.76,
+          "open": 104.89,
+          "high": 113.16,
+          "low": 101.4,
+          "volume": 180832900,
+          "volumeM": "180.83M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 111.78,
+          "open": 106.9,
+          "high": 114.77,
+          "low": 106.31,
+          "volume": 131169000,
+          "volumeM": "131.17M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 121.04,
+          "open": 116.84,
+          "high": 123.2,
+          "low": 115.5,
+          "volume": 178704600,
+          "volumeM": "178.7M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 126.0,
+          "open": 120.52,
+          "high": 128.27,
+          "low": 111.52,
+          "volume": 188535500,
+          "volumeM": "188.54M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 115.68,
+          "open": 118.79,
+          "high": 120.12,
+          "low": 113.73,
+          "volume": 109552281,
+          "volumeM": "109.55M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "AVGO",
+      "symbol": "AVGO",
+      "name": "Broadcom Inc.",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 313.55,
+          "open": 320.86,
+          "high": 324.46,
+          "low": 304.56,
+          "volume": 41104900,
+          "volumeM": "41.1M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 301.08,
+          "open": 301.29,
+          "high": 309.18,
+          "low": 297.8,
+          "volume": 31269900,
+          "volumeM": "31.27M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 300.86,
+          "open": 286.98,
+          "high": 301.27,
+          "low": 278.0,
+          "volume": 34349500,
+          "volumeM": "34.35M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 312.34,
+          "open": 305.21,
+          "high": 313.13,
+          "low": 304.75,
+          "volume": 17092000,
+          "volumeM": "17.09M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 324.3,
+          "open": 323.03,
+          "high": 329.82,
+          "low": 318.8,
+          "volume": 35686800,
+          "volumeM": "35.69M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 341.86,
+          "open": 332.51,
+          "high": 346.06,
+          "low": 330.0,
+          "volume": 26396900,
+          "volumeM": "26.4M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 340.36,
+          "open": 340.04,
+          "high": 343.88,
+          "low": 334.93,
+          "volume": 17673800,
+          "volumeM": "17.67M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 344.08,
+          "open": 343.57,
+          "high": 345.67,
+          "low": 337.81,
+          "volume": 16564700,
+          "volumeM": "16.56M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 317.18,
+          "open": 328.03,
+          "high": 328.92,
+          "low": 312.8,
+          "volume": 28200900,
+          "volumeM": "28.2M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 310.22,
+          "open": 306.62,
+          "high": 311.49,
+          "low": 300.75,
+          "volume": 22377403,
+          "volumeM": "22.38M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "CRWD",
+      "symbol": "CRWD",
+      "name": "CrowdStrike Holdings, Inc.",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 208.97,
+          "open": 217.63,
+          "high": 225.51,
+          "low": 200.53,
+          "volume": 42442800,
+          "volumeM": "42.44M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 210.86,
+          "open": 210.53,
+          "high": 215.5,
+          "low": 208.11,
+          "volume": 17624500,
+          "volumeM": "17.62M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 209.3,
+          "open": 202.01,
+          "high": 210.3,
+          "low": 194.7,
+          "volume": 14571700,
+          "volumeM": "14.57M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 217.2,
+          "open": 210.7,
+          "high": 217.61,
+          "low": 205.77,
+          "volume": 8953200,
+          "volumeM": "8.95M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 235.24,
+          "open": 222.61,
+          "high": 236.07,
+          "low": 221.01,
+          "volume": 17588500,
+          "volumeM": "17.59M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 232.97,
+          "open": 230.15,
+          "high": 237.69,
+          "low": 230.02,
+          "volume": 10495000,
+          "volumeM": "10.49M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 239.25,
+          "open": 228.02,
+          "high": 239.61,
+          "low": 222.36,
+          "volume": 11029700,
+          "volumeM": "11.03M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 271.62,
+          "open": 260.75,
+          "high": 278.37,
+          "low": 259.67,
+          "volume": 23052300,
+          "volumeM": "23.05M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 267.31,
+          "open": 270.98,
+          "high": 274.66,
+          "low": 262.3,
+          "volume": 11710300,
+          "volumeM": "11.71M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 245.47,
+          "open": 268.14,
+          "high": 268.37,
+          "low": 243.64,
+          "volume": 13716384,
+          "volumeM": "13.72M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "CSCO",
+      "symbol": "CSCO",
+      "name": "Cisco Systems, Inc.",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 96.8,
+          "open": 96.7,
+          "high": 97.24,
+          "low": 94.61,
+          "volume": 27468500,
+          "volumeM": "27.47M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 93.99,
+          "open": 95.7,
+          "high": 96.0,
+          "low": 92.67,
+          "volume": 22790500,
+          "volumeM": "22.79M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 94.2,
+          "open": 91.2,
+          "high": 94.46,
+          "low": 91.03,
+          "volume": 18532700,
+          "volumeM": "18.53M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 97.04,
+          "open": 96.87,
+          "high": 97.1,
+          "low": 95.3,
+          "volume": 8646900,
+          "volumeM": "8.65M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 98.13,
+          "open": 97.93,
+          "high": 98.5,
+          "low": 96.94,
+          "volume": 39160500,
+          "volumeM": "39.16M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 101.68,
+          "open": 99.24,
+          "high": 102.01,
+          "low": 98.75,
+          "volume": 25111900,
+          "volumeM": "25.11M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 101.44,
+          "open": 101.2,
+          "high": 101.95,
+          "low": 100.63,
+          "volume": 17599600,
+          "volumeM": "17.6M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 109.06,
+          "open": 106.41,
+          "high": 111.72,
+          "low": 104.93,
+          "volume": 34236700,
+          "volumeM": "34.24M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 109.46,
+          "open": 108.34,
+          "high": 109.65,
+          "low": 107.21,
+          "volume": 23067200,
+          "volumeM": "23.07M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 110.64,
+          "open": 108.86,
+          "high": 114.06,
+          "low": 108.61,
+          "volume": 24342508,
+          "volumeM": "24.34M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "GOOG",
+      "symbol": "GOOG",
+      "name": "Alphabet Inc.",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 279.53,
+          "open": 282.49,
+          "high": 282.62,
+          "low": 273.0,
+          "volume": 31443000,
+          "volumeM": "31.44M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 276.58,
+          "open": 279.05,
+          "high": 279.05,
+          "low": 273.91,
+          "volume": 24092100,
+          "volumeM": "24.09M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 270.98,
+          "open": 263.32,
+          "high": 271.6,
+          "low": 260.69,
+          "volume": 27916900,
+          "volumeM": "27.92M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 272.44,
+          "open": 277.02,
+          "high": 277.3,
+          "low": 268.2,
+          "volume": 14018400,
+          "volumeM": "14.02M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 291.78,
+          "open": 275.95,
+          "high": 292.46,
+          "low": 275.95,
+          "volume": 44755600,
+          "volumeM": "44.76M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 296.6,
+          "open": 291.77,
+          "high": 298.15,
+          "low": 291.25,
+          "volume": 30496200,
+          "volumeM": "30.5M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 288.49,
+          "open": 295.32,
+          "high": 296.38,
+          "low": 287.55,
+          "volume": 20889200,
+          "volumeM": "20.89M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 287.74,
+          "open": 286.81,
+          "high": 288.75,
+          "low": 285.41,
+          "volume": 14607800,
+          "volumeM": "14.61M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 281.75,
+          "open": 285.68,
+          "high": 290.54,
+          "low": 279.71,
+          "volume": 19674100,
+          "volumeM": "19.67M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 283.98,
+          "open": 286.35,
+          "high": 287.65,
+          "low": 283.1,
+          "volume": 16650651,
+          "volumeM": "16.65M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "GOOGL",
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc.",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 282.1,
+          "open": 284.28,
+          "high": 285.14,
+          "low": 275.36,
+          "volume": 44375600,
+          "volumeM": "44.38M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 279.05,
+          "open": 281.6,
+          "high": 281.78,
+          "low": 276.03,
+          "volume": 33924200,
+          "volumeM": "33.92M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 273.1,
+          "open": 265.1,
+          "high": 273.62,
+          "low": 262.73,
+          "volume": 41283700,
+          "volumeM": "41.28M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 274.96,
+          "open": 279.14,
+          "high": 279.58,
+          "low": 270.03,
+          "volume": 22623000,
+          "volumeM": "22.62M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 295.16,
+          "open": 278.46,
+          "high": 296.0,
+          "low": 278.3,
+          "volume": 70487000,
+          "volumeM": "70.49M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 299.98,
+          "open": 295.29,
+          "high": 301.68,
+          "low": 294.55,
+          "volume": 41877600,
+          "volumeM": "41.88M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 291.63,
+          "open": 298.42,
+          "high": 299.94,
+          "low": 290.8,
+          "volume": 35797300,
+          "volumeM": "35.8M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 291.71,
+          "open": 289.91,
+          "high": 292.15,
+          "low": 288.77,
+          "volume": 27739300,
+          "volumeM": "27.74M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 285.39,
+          "open": 289.53,
+          "high": 294.42,
+          "low": 283.34,
+          "volume": 28694100,
+          "volumeM": "28.69M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 287.75,
+          "open": 290.38,
+          "high": 291.76,
+          "low": 286.86,
+          "volume": 24460166,
+          "volumeM": "24.46M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "INTC",
+      "symbol": "INTC",
+      "name": "Intel Corporation",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 59.66,
+          "open": 59.07,
+          "high": 59.77,
+          "low": 56.66,
+          "volume": 165246200,
+          "volumeM": "165.25M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 54.8,
+          "open": 57.3,
+          "high": 57.54,
+          "low": 53.54,
+          "volume": 132667900,
+          "volumeM": "132.67M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 54.47,
+          "open": 52.01,
+          "high": 55.0,
+          "low": 49.16,
+          "volume": 129277900,
+          "volumeM": "129.28M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 57.4,
+          "open": 56.55,
+          "high": 58.38,
+          "low": 54.55,
+          "volume": 76574100,
+          "volumeM": "76.57M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 59.2,
+          "open": 58.1,
+          "high": 59.57,
+          "low": 57.52,
+          "volume": 126190800,
+          "volumeM": "126.19M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 62.54,
+          "open": 60.02,
+          "high": 63.09,
+          "low": 59.64,
+          "volume": 103152000,
+          "volumeM": "103.15M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 60.5,
+          "open": 60.82,
+          "high": 61.74,
+          "low": 58.82,
+          "volume": 92942800,
+          "volumeM": "92.94M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 63.06,
+          "open": 60.91,
+          "high": 63.92,
+          "low": 60.86,
+          "volume": 101198600,
+          "volumeM": "101.2M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 58.51,
+          "open": 59.84,
+          "high": 60.19,
+          "low": 57.68,
+          "volume": 109880400,
+          "volumeM": "109.88M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 55.64,
+          "open": 55.97,
+          "high": 56.2,
+          "low": 54.36,
+          "volume": 84470172,
+          "volumeM": "84.47M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "META",
+      "symbol": "META",
+      "name": "Meta Platforms, Inc.",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 597.6,
+          "open": 591.72,
+          "high": 602.46,
+          "low": 579.78,
+          "volume": 19106900,
+          "volumeM": "19.11M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 589.82,
+          "open": 589.5,
+          "high": 600.32,
+          "low": 584.26,
+          "volume": 12181600,
+          "volumeM": "12.18M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 609.89,
+          "open": 575.34,
+          "high": 611.06,
+          "low": 567.75,
+          "volume": 18668200,
+          "volumeM": "18.67M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 628.96,
+          "open": 628.39,
+          "high": 636.62,
+          "low": 620.8,
+          "volume": 11143500,
+          "volumeM": "11.14M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 633.47,
+          "open": 630.83,
+          "high": 641.85,
+          "low": 621.8,
+          "volume": 19381400,
+          "volumeM": "19.38M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 647.97,
+          "open": 633.85,
+          "high": 652.55,
+          "low": 631.79,
+          "volume": 14918200,
+          "volumeM": "14.92M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 646.3,
+          "open": 651.24,
+          "high": 655.75,
+          "low": 637.71,
+          "volume": 12072300,
+          "volumeM": "12.07M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 627.51,
+          "open": 636.37,
+          "high": 636.97,
+          "low": 625.0,
+          "volume": 10509200,
+          "volumeM": "10.51M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 625.7,
+          "open": 631.17,
+          "high": 651.29,
+          "low": 622.45,
+          "volume": 13591400,
+          "volumeM": "13.59M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 650.6,
+          "open": 638.05,
+          "high": 659.11,
+          "low": 637.32,
+          "volume": 15720058,
+          "volumeM": "15.72M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "MRVL",
+      "symbol": "MRVL",
+      "name": "Marvell Technology, Inc.",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 144.74,
+          "open": 145.97,
+          "high": 149.98,
+          "low": 139.26,
+          "volume": 36890300,
+          "volumeM": "36.89M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 131.57,
+          "open": 139.54,
+          "high": 140.75,
+          "low": 128.14,
+          "volume": 28181700,
+          "volumeM": "28.18M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 130.93,
+          "open": 122.84,
+          "high": 131.14,
+          "low": 117.8,
+          "volume": 28713100,
+          "volumeM": "28.71M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 140.54,
+          "open": 139.46,
+          "high": 141.82,
+          "low": 132.32,
+          "volume": 18352700,
+          "volumeM": "18.35M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 144.93,
+          "open": 144.7,
+          "high": 148.23,
+          "low": 141.78,
+          "volume": 34094400,
+          "volumeM": "34.09M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 153.67,
+          "open": 149.52,
+          "high": 155.57,
+          "low": 146.78,
+          "volume": 53485200,
+          "volumeM": "53.49M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 153.92,
+          "open": 144.7,
+          "high": 155.19,
+          "low": 144.0,
+          "volume": 49655500,
+          "volumeM": "49.66M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 161.45,
+          "open": 156.22,
+          "high": 165.76,
+          "low": 155.51,
+          "volume": 36056900,
+          "volumeM": "36.06M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 151.91,
+          "open": 152.26,
+          "high": 155.09,
+          "low": 147.83,
+          "volume": 28971100,
+          "volumeM": "28.97M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 146.71,
+          "open": 143.59,
+          "high": 147.69,
+          "low": 138.97,
+          "volume": 24175401,
+          "volumeM": "24.18M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "MSFT",
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 492.5,
+          "open": 506.06,
+          "high": 509.15,
+          "low": 492.02,
+          "volume": 30404400,
+          "volumeM": "30.4M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 496.13,
+          "open": 490.13,
+          "high": 501.82,
+          "low": 488.43,
+          "volume": 23104500,
+          "volumeM": "23.1M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 489.93,
+          "open": 485.23,
+          "high": 493.44,
+          "low": 477.39,
+          "volume": 26759500,
+          "volumeM": "26.76M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 492.85,
+          "open": 499.76,
+          "high": 500.47,
+          "low": 488.83,
+          "volume": 12489400,
+          "volumeM": "12.49M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 487.2,
+          "open": 494.0,
+          "high": 495.9,
+          "low": 485.79,
+          "volume": 40284300,
+          "volumeM": "40.28M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 475.46,
+          "open": 484.3,
+          "high": 484.8,
+          "low": 471.96,
+          "volume": 34237000,
+          "volumeM": "34.24M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 476.54,
+          "open": 475.95,
+          "high": 478.22,
+          "low": 468.07,
+          "volume": 22974200,
+          "volumeM": "22.97M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 467.11,
+          "open": 470.31,
+          "high": 470.31,
+          "low": 465.51,
+          "volume": 20402300,
+          "volumeM": "20.4M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 450.0,
+          "open": 457.95,
+          "high": 459.16,
+          "low": 446.13,
+          "volume": 28161900,
+          "volumeM": "28.16M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 458.57,
+          "open": 456.49,
+          "high": 460.17,
+          "low": 450.52,
+          "volume": 21706517,
+          "volumeM": "21.71M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "MU",
+      "symbol": "MU",
+      "name": "Micron Technology, Inc.",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 707.7,
+          "open": 690.72,
+          "high": 720.69,
+          "low": 666.66,
+          "volume": 49973900,
+          "volumeM": "49.97M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 629.79,
+          "open": 669.39,
+          "high": 672.07,
+          "low": 622.22,
+          "volume": 39141400,
+          "volumeM": "39.14M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 601.25,
+          "open": 574.96,
+          "high": 604.95,
+          "low": 548.13,
+          "volume": 52988400,
+          "volumeM": "52.99M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 646.95,
+          "open": 630.13,
+          "high": 654.44,
+          "low": 607.27,
+          "volume": 26904900,
+          "volumeM": "26.9M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 690.46,
+          "open": 674.75,
+          "high": 703.5,
+          "low": 669.84,
+          "volume": 41741800,
+          "volumeM": "41.74M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 731.58,
+          "open": 707.58,
+          "high": 738.3,
+          "low": 686.64,
+          "volume": 37034600,
+          "volumeM": "37.03M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 719.51,
+          "open": 713.55,
+          "high": 759.72,
+          "low": 712.93,
+          "volume": 32932700,
+          "volumeM": "32.93M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 761.1,
+          "open": 738.47,
+          "high": 774.8,
+          "low": 736.01,
+          "volume": 34951600,
+          "volumeM": "34.95M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 727.08,
+          "open": 719.5,
+          "high": 743.43,
+          "low": 705.61,
+          "volume": 36169900,
+          "volumeM": "36.17M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 678.12,
+          "open": 682.12,
+          "high": 682.12,
+          "low": 653.88,
+          "volume": 30327433,
+          "volumeM": "30.33M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "NVDA",
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 164.79,
+          "open": 166.77,
+          "high": 171.23,
+          "low": 156.68,
+          "volume": 782593300,
+          "volumeM": "782.59M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 155.13,
+          "open": 158.85,
+          "high": 159.66,
+          "low": 150.26,
+          "volume": 386223600,
+          "volumeM": "386.22M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 149.06,
+          "open": 143.83,
+          "high": 150.13,
+          "low": 140.94,
+          "volume": 366571900,
+          "volumeM": "366.57M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 150.25,
+          "open": 151.66,
+          "high": 151.74,
+          "low": 145.16,
+          "volume": 185759600,
+          "volumeM": "185.76M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 152.31,
+          "open": 147.08,
+          "high": 153.23,
+          "low": 146.65,
+          "volume": 282858200,
+          "volumeM": "282.86M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 156.42,
+          "open": 156.79,
+          "high": 159.72,
+          "low": 155.32,
+          "volume": 233019800,
+          "volumeM": "233.02M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 151.72,
+          "open": 153.1,
+          "high": 153.43,
+          "low": 149.22,
+          "volume": 206435700,
+          "volumeM": "206.44M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 150.57,
+          "open": 146.17,
+          "high": 152.33,
+          "low": 146.1,
+          "volume": 265504100,
+          "volumeM": "265.5M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 138.81,
+          "open": 140.05,
+          "high": 141.18,
+          "low": 136.51,
+          "volume": 341870600,
+          "volumeM": "341.87M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 130.87,
+          "open": 129.6,
+          "high": 132.46,
+          "low": 126.54,
+          "volume": 327375715,
+          "volumeM": "327.38M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "PANW",
+      "symbol": "PANW",
+      "name": "Palo Alto Networks, Inc.",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 353.43,
+          "open": 361.82,
+          "high": 367.24,
+          "low": 350.51,
+          "volume": 10172000,
+          "volumeM": "10.17M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 352.99,
+          "open": 349.0,
+          "high": 358.88,
+          "low": 346.44,
+          "volume": 5989300,
+          "volumeM": "5.99M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 356.14,
+          "open": 339.0,
+          "high": 358.28,
+          "low": 337.23,
+          "volume": 6690900,
+          "volumeM": "6.69M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 366.76,
+          "open": 343.44,
+          "high": 367.26,
+          "low": 338.57,
+          "volume": 5330400,
+          "volumeM": "5.33M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 403.96,
+          "open": 379.01,
+          "high": 411.85,
+          "low": 378.01,
+          "volume": 12293200,
+          "volumeM": "12.29M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 397.57,
+          "open": 394.46,
+          "high": 404.8,
+          "low": 386.45,
+          "volume": 7737400,
+          "volumeM": "7.74M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 404.58,
+          "open": 391.63,
+          "high": 407.05,
+          "low": 386.45,
+          "volume": 5731500,
+          "volumeM": "5.73M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 461.91,
+          "open": 446.39,
+          "high": 474.29,
+          "low": 444.91,
+          "volume": 20055900,
+          "volumeM": "20.06M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 466.61,
+          "open": 461.29,
+          "high": 473.95,
+          "low": 455.07,
+          "volume": 9382800,
+          "volumeM": "9.38M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 455.14,
+          "open": 474.26,
+          "high": 476.0,
+          "low": 445.46,
+          "volume": 9251458,
+          "volumeM": "9.25M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "SNDK",
+      "symbol": "SNDK",
+      "name": "Sandisk Corporation",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 87.71,
+          "open": 98.58,
+          "high": 99.07,
+          "low": 86.96,
+          "volume": 114032600,
+          "volumeM": "114.03M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 77.95,
+          "open": 82.71,
+          "high": 83.82,
+          "low": 74.83,
+          "volume": 97538200,
+          "volumeM": "97.54M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 73.61,
+          "open": 71.32,
+          "high": 73.77,
+          "low": 67.02,
+          "volume": 124401200,
+          "volumeM": "124.4M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 85.36,
+          "open": 79.92,
+          "high": 85.44,
+          "low": 77.1,
+          "volume": 97928200,
+          "volumeM": "97.93M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 89.83,
+          "open": 90.8,
+          "high": 94.51,
+          "low": 87.17,
+          "volume": 144638500,
+          "volumeM": "144.64M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 93.87,
+          "open": 89.57,
+          "high": 94.18,
+          "low": 85.26,
+          "volume": 137634200,
+          "volumeM": "137.63M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 90.07,
+          "open": 89.0,
+          "high": 92.8,
+          "low": 86.01,
+          "volume": 119081700,
+          "volumeM": "119.08M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 101.12,
+          "open": 93.73,
+          "high": 102.91,
+          "low": 93.67,
+          "volume": 152484700,
+          "volumeM": "152.48M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 102.46,
+          "open": 96.68,
+          "high": 106.48,
+          "low": 96.43,
+          "volume": 153880800,
+          "volumeM": "153.88M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 90.83,
+          "open": 93.72,
+          "high": 93.86,
+          "low": 88.29,
+          "volume": 116671554,
+          "volumeM": "116.67M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "SPCX",
+      "symbol": "SPCX",
+      "name": "Space Exploration Technologies Corp.",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 133.35,
+          "open": 140.04,
+          "high": 141.87,
+          "low": 133.1,
+          "volume": 96162800,
+          "volumeM": "96.16M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 125.81,
+          "open": 131.9,
+          "high": 132.5,
+          "low": 123.52,
+          "volume": 104030800,
+          "volumeM": "104.03M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 127.44,
+          "open": 118.47,
+          "high": 128.45,
+          "low": 112.93,
+          "volume": 148279900,
+          "volumeM": "148.28M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 133.59,
+          "open": 131.19,
+          "high": 134.44,
+          "low": 129.1,
+          "volume": 51364400,
+          "volumeM": "51.36M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 137.92,
+          "open": 131.44,
+          "high": 138.5,
+          "low": 130.06,
+          "volume": 93963700,
+          "volumeM": "93.96M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 137.5,
+          "open": 139.2,
+          "high": 140.41,
+          "low": 137.2,
+          "volume": 85992600,
+          "volumeM": "85.99M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 139.87,
+          "open": 135.25,
+          "high": 140.28,
+          "low": 135.25,
+          "volume": 58239800,
+          "volumeM": "58.24M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 138.74,
+          "open": 138.41,
+          "high": 140.76,
+          "low": 137.71,
+          "volume": 68760800,
+          "volumeM": "68.76M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 132.01,
+          "open": 136.11,
+          "high": 137.68,
+          "low": 130.69,
+          "volume": 71082300,
+          "volumeM": "71.08M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 128.2,
+          "open": 131.65,
+          "high": 132.72,
+          "low": 126.88,
+          "volume": 84110367,
+          "volumeM": "84.11M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "TSLA",
+      "symbol": "TSLA",
+      "name": "Tesla, Inc.",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 385.46,
+          "open": 374.74,
+          "high": 393.83,
+          "low": 371.95,
+          "volume": 47105900,
+          "volumeM": "47.11M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 384.68,
+          "open": 383.77,
+          "high": 390.09,
+          "low": 375.5,
+          "volume": 28792900,
+          "volumeM": "28.79M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 380.14,
+          "open": 370.52,
+          "high": 383.73,
+          "low": 357.64,
+          "volume": 34915800,
+          "volumeM": "34.92M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 400.0,
+          "open": 391.34,
+          "high": 401.18,
+          "low": 384.66,
+          "volume": 26634600,
+          "volumeM": "26.63M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 413.73,
+          "open": 415.02,
+          "high": 417.0,
+          "low": 404.11,
+          "volume": 46547300,
+          "volumeM": "46.55M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 424.46,
+          "open": 417.75,
+          "high": 425.66,
+          "low": 413.13,
+          "volume": 35038900,
+          "volumeM": "35.04M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 424.59,
+          "open": 419.93,
+          "high": 427.86,
+          "low": 415.43,
+          "volume": 26108400,
+          "volumeM": "26.11M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 424.76,
+          "open": 420.07,
+          "high": 430.5,
+          "low": 418.08,
+          "volume": 25044400,
+          "volumeM": "25.04M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 410.65,
+          "open": 420.31,
+          "high": 424.57,
+          "low": 408.35,
+          "volume": 31163200,
+          "volumeM": "31.16M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 368.12,
+          "open": 370.61,
+          "high": 371.6,
+          "low": 357.7,
+          "volume": 73140997,
+          "volumeM": "73.14M",
+          "is_predicted": false
+        }
+      ]
+    },
+    {
+      "code": "TSM",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing Company Limited",
+      "prices": [
+        {
+          "date": "2026-11-23",
+          "dateShort": "11/23",
+          "close": 363.6,
+          "open": 385.49,
+          "high": 386.9,
+          "low": 361.66,
+          "volume": 31668200,
+          "volumeM": "31.67M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-24",
+          "dateShort": "11/24",
+          "close": 349.2,
+          "open": 356.47,
+          "high": 357.2,
+          "low": 339.73,
+          "volume": 17256900,
+          "volumeM": "17.26M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-25",
+          "dateShort": "11/25",
+          "close": 342.34,
+          "open": 329.13,
+          "high": 343.17,
+          "low": 321.1,
+          "volume": 22861100,
+          "volumeM": "22.86M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-27",
+          "dateShort": "11/27",
+          "close": 353.34,
+          "open": 352.64,
+          "high": 354.36,
+          "low": 344.6,
+          "volume": 9487400,
+          "volumeM": "9.49M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-11-30",
+          "dateShort": "11/30",
+          "close": 365.37,
+          "open": 366.0,
+          "high": 369.69,
+          "low": 362.8,
+          "volume": 17359500,
+          "volumeM": "17.36M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-01",
+          "dateShort": "12/01",
+          "close": 378.32,
+          "open": 371.36,
+          "high": 379.24,
+          "low": 367.9,
+          "volume": 13854400,
+          "volumeM": "13.85M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 370.61,
+          "open": 373.02,
+          "high": 375.7,
+          "low": 365.51,
+          "volume": 8784900,
+          "volumeM": "8.78M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 376.05,
+          "open": 372.26,
+          "high": 381.87,
+          "low": 372.13,
+          "volume": 9660200,
+          "volumeM": "9.66M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 358.41,
+          "open": 360.42,
+          "high": 363.93,
+          "low": 356.34,
+          "volume": 13904500,
+          "volumeM": "13.9M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 340.8,
+          "open": 342.97,
+          "high": 346.22,
+          "low": 337.67,
+          "volume": 20327377,
+          "volumeM": "20.33M",
+          "is_predicted": false
+        }
+      ]
+    }
+  ]
+}
