@@ -7,66 +7,103 @@ Saves up to two records per stock day: [Actual] and [AI Predicted].
 
 import os
 import sys
+import re
 import json
 import time
 from datetime import datetime, timedelta
 from pathlib import Path
 import yfinance as yf
+from curl_cffi import requests as cffi_requests
 from openai import OpenAI
+
+# Force line-buffered output for real-time GitHub Actions logs
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(line_buffering=True)
 
 # ── OpenRouter Configuration ──────────────────────────────────────────────────
 OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY", "")
 OUTPUT_FILE = Path("public/data/predictions.json")
 AI_MODEL_ID = "@preset/free"
 
-# Top 20 High-Turnover US Stocks to track — fetched dynamically from etnet
+# Top 20 High-Turnover US Stocks to track — fetched dynamically from ETNet / AAStocks
 # PINNED_TICKERS are always tracked (always at top, live data via existing pipeline)
 PINNED_TICKERS = ["QQQ", "VOO"]
-US_TICKERS = []
 
 
 def fetch_us_tickers_from_etnet():
-    """Fetch top 20 US stocks by turnover from etnet."""
-    import urllib.request
-    import re
+    """Fetch top 20 US stocks by turnover from ETNet (primary) or AAStocks (fallback)."""
+    # ── Primary: ETNet US Top 20 (via curl_cffi) ───────────────────────────────
+    etnet_url = "https://www.etnet.com.hk/www/tc/us-stocks/top20.php?tab=turnover"
+    print("📡 Fetching US Top 20 from ETNet (curl_cffi)...", flush=True)
+    try:
+        resp = cffi_requests.get(
+            etnet_url,
+            impersonate="chrome",
+            headers={
+                "Accept-Language": "zh-HK,zh-TW;q=0.9,zh;q=0.8,en;q=0.7",
+                "Referer": "https://www.etnet.com.hk/www/tc/us-stocks/",
+            },
+            timeout=20,
+        )
+        resp.raise_for_status()
+        pattern = r'/www/tc/us-stocks/quote/([A-Z]+)'
+        tickers = sorted(set(re.findall(pattern, resp.text)))[:20]
+        if tickers:
+            print(f"✅ [Etnet] Fetched {len(tickers)} tickers: {tickers}", flush=True)
+            return tickers
+        print("⚠️ [Etnet] Returned 0 tickers, trying AAStocks fallback...", flush=True)
+    except Exception as e:
+        print(f"⚠️ [Etnet] Failed to fetch tickers ({e}), trying AAStocks fallback...", flush=True)
 
-    url = "https://www.etnet.com.hk/www/tc/us-stocks/top20.php?tab=turnover"
-    headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-    }
-    req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=15) as response:
-        html = response.read().decode("utf-8")
+    # ── Fallback: AAStocks Active US Stocks (via curl_cffi) ────────────────────
+    aastocks_url = "https://www.aastocks.com/tc/usq/quote/activeusstocks.aspx?ex=2&cate=5"
+    print("📡 Fetching AAStocks Active US Stocks fallback (curl_cffi)...", flush=True)
+    try:
+        resp = cffi_requests.get(
+            aastocks_url,
+            impersonate="chrome",
+            headers={
+                "Accept-Language": "zh-HK,zh-TW;q=0.9,zh;q=0.8,en;q=0.7",
+                "Referer": "https://www.aastocks.com/tc/usq/quote/",
+            },
+            timeout=20,
+        )
+        resp.raise_for_status()
+        html = resp.text
 
-    # Extract unique stock symbols from quote links
-    pattern = r'/www/tc/us-stocks/quote/([A-Z]+)'
-    tickers = sorted(set(re.findall(pattern, html)))[:20]
-
-    print(f"[Etnet] Fetched {len(tickers)} tickers: {tickers}")
-    return tickers
+        # Match AAStocks US quote links (e.g. symbol=NVDA, quote.aspx?symbol=NVDA.US, /quote/AAPL)
+        raw_tickers = re.findall(
+            r'(?:symbol=|/quote/)([A-Z]{1,5})(?:\.US)?(?:[^A-Z0-9]|$)',
+            html,
+        )
+        seen, tickers = set(), []
+        for t in raw_tickers:
+            if t not in seen:
+                seen.add(t)
+                tickers.append(t)
+        tickers = tickers[:20]
+        if tickers:
+            print(f"✅ [AAStocks] Fallback fetched {len(tickers)} tickers: {tickers}", flush=True)
+            return tickers
+        print("❌ [AAStocks] Fallback returned 0 tickers.", flush=True)
+        return []
+    except Exception as e:
+        print(f"❌ [AAStocks] Fallback failed: {e}", flush=True)
+        return []
 
 
 def build_ticker_list():
-    """Combine PINNED_TICKERS (always first) + ETNet dynamic list (deduped)."""
-    try:
-        etnet_tickers = fetch_us_tickers_from_etnet()
-    except Exception as e:
-        print(f"[Etnet] Failed to fetch tickers: {e}")
-        etnet_tickers = [
-            "NVDA", "AAPL", "MSFT", "AMZN", "TSLA", "GOOGL", "META", "NFLX",
-            "AMD", "SPY", "IWM", "AVGO", "COIN", "PLTR", "SOXX", "XLF",
-            "XLK", "VGT", "MU", "INTC",
-        ]
+    """Combine PINNED_TICKERS (always first) + dynamic list (no hardcode fallback)."""
+    etnet_tickers = fetch_us_tickers_from_etnet()
+    if not etnet_tickers:
+        print("❌ Failed to fetch US tickers from both ETNet and AAStocks.", flush=True)
+        sys.exit(1)
 
     pinned_set = set(PINNED_TICKERS)
     deduped_etnet = [t for t in etnet_tickers if t not in pinned_set]
     combined = PINNED_TICKERS + deduped_etnet
-    print(f"[Tickers] Pinned: {PINNED_TICKERS} | Total: {len(combined)} → {combined}")
+    print(f"[Tickers] Pinned: {PINNED_TICKERS} | Total: {len(combined)} → {combined}", flush=True)
     return combined
-
-
-if not US_TICKERS:
-    US_TICKERS = build_ticker_list()
 
 
 def get_openrouter_client():
@@ -85,7 +122,7 @@ def load_existing_database():
             data = json.load(f)
             return data.get("stocks", {})
     except Exception as e:
-        print(f"⚠️ Failed to load existing database: {e}")
+        print(f"⚠️ Failed to load existing database: {e}", flush=True)
         return {}
 
 
@@ -105,19 +142,19 @@ def fetch_global_indices():
             obj = yf.Ticker(ticker)
             hist = obj.history(period="5d")
             if hist.empty:
-                print(f"⚠️ No history for index {ticker}")
+                print(f"⚠️ No history for index {ticker}", flush=True)
                 continue
 
             hist = hist.dropna(subset=["Close"])
             if len(hist) < 2:
-                print(f"⚠️ Less than 2 valid days for index {ticker}")
+                print(f"⚠️ Less than 2 valid days for index {ticker}", flush=True)
                 continue
 
             close_today = round(float(hist["Close"].iloc[-1]), 2)
             close_yesterday = round(float(hist["Close"].iloc[-2]), 2)
 
             if pd.isna(close_today) or pd.isna(close_yesterday):
-                print(f"⚠️ NaN in index {ticker} close values, skipping")
+                print(f"⚠️ NaN in index {ticker} close values, skipping", flush=True)
                 continue
 
             change = round(close_today - close_yesterday, 2)
@@ -129,12 +166,12 @@ def fetch_global_indices():
                 "pct": pct,
                 "isPositive": change >= 0,
             }
-            print(f"📈 {info['name']}: {close_today} ({change:+.2f} / {pct:+.2f}%)")
+            print(f"📈 {info['name']}: {close_today} ({change:+.2f} / {pct:+.2f}%)", flush=True)
         except Exception as e:
-            print(f"⚠️ Failed to fetch index {ticker}: {e}")
+            print(f"⚠️ Failed to fetch index {ticker}: {e}", flush=True)
 
     if not results:
-        print("⚠️ No indices fetched — all failed, using empty defaults")
+        print("⚠️ No indices fetched — all failed, using empty defaults", flush=True)
     return results
 
 
@@ -144,7 +181,7 @@ def fetch_us_prices(tickers):
     results = []
     for ticker_symbol in tickers:
         try:
-            print(f"📊 Fetching Yahoo Finance data for {ticker_symbol}...")
+            print(f"📊 Fetching Yahoo Finance data for {ticker_symbol}...", flush=True)
             ticker = yf.Ticker(ticker_symbol)
             info = ticker.info
             name = info.get("longName", ticker_symbol)
@@ -184,13 +221,13 @@ def fetch_us_prices(tickers):
                 "prices": rows,
             })
         except Exception as e:
-            print(f"❌ Yahoo Finance fetch failed for {ticker_symbol}: {e}")
+            print(f"❌ Yahoo Finance fetch failed for {ticker_symbol}: {e}", flush=True)
     return results
 
 
 def call_openrouter_vector_engine(history_rows, ticker_symbol):
     if not OPENROUTER_API_KEY:
-        print("⚠️ OPENROUTER_API_KEY is not defined.")
+        print("⚠️ OPENROUTER_API_KEY is not defined.", flush=True)
         return None, "持有"
 
     segments = []
@@ -240,7 +277,7 @@ def call_openrouter_vector_engine(history_rows, ticker_symbol):
         if not raw:
             raw = getattr(msg, "reasoning_content", None) or getattr(msg, "reasoning", None)
         if not raw:
-            print(f"⚠️ Model returned empty content for {ticker_symbol}")
+            print(f"⚠️ Model returned empty content for {ticker_symbol}", flush=True)
             return None, "持有"
         raw = raw.strip()
         if raw.startswith("```"):
@@ -292,17 +329,21 @@ def call_openrouter_vector_engine(history_rows, ticker_symbol):
             })
         return normalised, recommendation
     except Exception as e:
-        print(f"❌ OpenRouter failed for {ticker_symbol}: {e}")
+        print(f"❌ OpenRouter failed for {ticker_symbol}: {e}", flush=True)
         return None, "持有"
 
 
 def main():
+    start_ts = time.time()
+    print(f"🚀 Pipeline started at {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}", flush=True)
     existing_stocks = load_existing_database()
-    stocks_data = fetch_us_prices(US_TICKERS)
+
+    us_tickers = build_ticker_list()
+    stocks_data = fetch_us_prices(us_tickers)
     indices = fetch_global_indices()
 
     if not stocks_data:
-        print("❌ Scraper failed to fetch US pricing rows.")
+        print("❌ Scraper failed to fetch US pricing rows.", flush=True)
         sys.exit(1)
 
     final_predictions_db = {}
@@ -362,12 +403,12 @@ def main():
 
     raw_json = json.dumps(payload, ensure_ascii=False, indent=2)
     if "NaN" in raw_json or "Infinity" in raw_json:
-        print("❌ CRITICAL: NaN/Infinity detected in JSON output! Attempting to clean...")
+        print("❌ CRITICAL: NaN/Infinity detected in JSON output! Attempting to clean...", flush=True)
         raw_json = raw_json.replace(": NaN", ": null").replace(": Infinity", ": null")
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         f.write(raw_json)
-    print(f"✅ Telemetry database merged cleanly with past projections → {OUTPUT_FILE}")
+    print(f"✅ Telemetry database merged cleanly with past projections → {OUTPUT_FILE}", flush=True)
 
     HISTORY_DIR = Path("public/data/history")
     HISTORY_DIR.mkdir(parents=True, exist_ok=True)
@@ -397,10 +438,10 @@ def main():
     with open(history_file, "w", encoding="utf-8") as f:
         hist_json = json.dumps(history_data, ensure_ascii=False, indent=2)
         if "NaN" in hist_json or "Infinity" in hist_json:
-            print("⚠️ NaN in history JSON, cleaning...")
+            print("⚠️ NaN in history JSON, cleaning...", flush=True)
             hist_json = hist_json.replace(": NaN", ": null").replace(": Infinity", ": null")
         f.write(hist_json)
-    print(f"   ✅ History snapshot: {history_file}")
+    print(f"   ✅ History snapshot: {history_file}", flush=True)
 
     manifest_file = HISTORY_DIR / "manifest.json"
     existing_manifest = []
@@ -434,12 +475,12 @@ def main():
         existing_manifest.append(new_entry)
         existing_manifest.sort(key=lambda x: x["date"], reverse=True)
     else:
-        print("   ⚠️ History file not found, skipping manifest update")
+        print("   ⚠️ History file not found, skipping manifest update", flush=True)
         existing_manifest = [e for e in existing_manifest if (HISTORY_DIR / e["file"]).exists()]
 
     with open(manifest_file, "w", encoding="utf-8") as f:
         json.dump(existing_manifest, f, ensure_ascii=False)
-    print("   ✅ Manifest updated")
+    print(f"   ✅ Manifest updated (total runtime: {time.time() - start_ts:.1f}s)", flush=True)
 
 
 if __name__ == "__main__":
