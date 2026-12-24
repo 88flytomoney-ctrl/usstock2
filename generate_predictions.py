@@ -25,13 +25,13 @@ OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY", "")
 OUTPUT_FILE = Path("public/data/predictions.json")
 AI_MODEL_ID = "@preset/free"
 
-# Top 20 High-Turnover US Stocks to track — fetched dynamically from ETNet / AAStocks
+# Top 20 High-Turnover US Stocks to track — fetched dynamically from ETNet / Yahoo Finance
 # PINNED_TICKERS are always tracked (always at top, live data via existing pipeline)
 PINNED_TICKERS = ["QQQ", "VOO"]
 
 
 def fetch_us_tickers_from_etnet():
-    """Fetch top 20 US stocks by turnover from ETNet (primary) or AAStocks (fallback)."""
+    """Fetch top 20 US stocks by turnover from ETNet (primary) or Yahoo Finance (fallback)."""
     # ── Primary: ETNet US Top 20 (via curl_cffi) ───────────────────────────────
     etnet_url = "https://www.etnet.com.hk/www/tc/us-stocks/top20.php?tab=turnover"
     print("📡 Fetching US Top 20 from ETNet (curl_cffi)...", flush=True)
@@ -51,57 +51,46 @@ def fetch_us_tickers_from_etnet():
         if tickers:
             print(f"✅ [Etnet] Fetched {len(tickers)} tickers: {tickers}", flush=True)
             return tickers
-        print("⚠️ [Etnet] Returned 0 tickers, trying AAStocks fallback...", flush=True)
+        print("⚠️ [Etnet] Returned 0 tickers, trying Yahoo Finance fallback...", flush=True)
     except Exception as e:
-        print(f"⚠️ [Etnet] Failed to fetch tickers ({e}), trying AAStocks fallback...", flush=True)
+        print(f"⚠️ [Etnet] Failed to fetch tickers ({e}), trying Yahoo Finance fallback...", flush=True)
 
-    # ── Fallback: AAStocks Active US Stocks (via curl_cffi) ────────────────────
-    aastocks_url = "https://www.aastocks.com/tc/usq/quote/activeusstocks.aspx?ex=2&cate=5"
-    print("📡 Fetching AAStocks Active US Stocks fallback (curl_cffi)...", flush=True)
+    # ── Fallback: Yahoo Finance Most Actives JSON API (via curl_cffi) ──────────
+    yf_url = (
+        "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved"
+        "?formatted=false&lang=en-US&region=US&scrIds=most_actives&count=25"
+    )
+    print("📡 Fetching Yahoo Finance Most Actives fallback...", flush=True)
     try:
         resp = cffi_requests.get(
-            aastocks_url,
+            yf_url,
             impersonate="chrome",
-            headers={
-                "Accept-Language": "zh-HK,zh-TW;q=0.9,zh;q=0.8,en;q=0.7",
-                "Referer": "https://www.aastocks.com/tc/usq/quote/",
-            },
+            headers={"Accept": "application/json"},
             timeout=20,
         )
         resp.raise_for_status()
-        html = resp.text
-
-        # Match AAStocks US ticker formats: ?s=NVDA, symbol=NVDA, /quote/NVDA, or NVDA.US
-        raw_tickers = re.findall(
-            r'(?:[?&](?:s|symbol)=|/quote/)([A-Z]{1,5})(?:\.US)?(?:[^A-Z0-9]|$)',
-            html,
+        data = resp.json()
+        quotes = (
+            data.get("finance", {})
+            .get("result", [{}])[0]
+            .get("quotes", [])
         )
-        if not raw_tickers:
-            # Secondary match: explicit ".US" suffix anywhere in links/table/script
-            raw_tickers = re.findall(r'\b([A-Z]{1,5})\.US\b', html)
-
-        blacklist = {
-            "US", "HK", "TC", "EN", "CN", "ASP", "ASPX", "HTML",
-            "PHP", "JS", "CSS", "DIV", "SPAN", "NDX", "DJIA", "SPX", "DJI", "IXIC", "GSPC"
-        }
         seen, tickers = set(), []
-        for t in raw_tickers:
-            if t not in seen and t not in blacklist:
-                seen.add(t)
-                tickers.append(t)
+        for q in quotes:
+            sym = str(q.get("symbol", "")).strip().upper()
+            # Keep standard US stock/ETF symbols (skip warrants/units/special chars)
+            if sym and re.fullmatch(r'[A-Z]{1,5}', sym) and sym not in seen:
+                seen.add(sym)
+                tickers.append(sym)
         tickers = tickers[:20]
 
         if tickers:
-            print(f"✅ [AAStocks] Fallback fetched {len(tickers)} tickers: {tickers}", flush=True)
+            print(f"✅ [Yahoo] Fallback fetched {len(tickers)} tickers: {tickers}", flush=True)
             return tickers
-
-        # Debug: find AJAX/JSON endpoints or stock table links in the page
-        print("❌ [AAStocks] Found only header indices; scanning page for stock data source...", flush=True)
-        ajax_urls = re.findall(r'(?:/tc/usq/[^\s"\'<>]+|ajax[^\s"\'<>]+|json[^\s"\'<>]+)', html, re.IGNORECASE)
-        print(f"   Potential endpoints: {list(dict.fromkeys(ajax_urls))[:15]}", flush=True)
+        print("❌ [Yahoo] Fallback returned 0 tickers.", flush=True)
         return []
     except Exception as e:
-        print(f"❌ [AAStocks] Fallback failed: {e}", flush=True)
+        print(f"❌ [Yahoo] Fallback failed: {e}", flush=True)
         return []
 
 
@@ -109,7 +98,7 @@ def build_ticker_list():
     """Combine PINNED_TICKERS (always first) + dynamic list (no hardcode fallback)."""
     etnet_tickers = fetch_us_tickers_from_etnet()
     if not etnet_tickers:
-        print("❌ Failed to fetch US tickers from both ETNet and AAStocks.", flush=True)
+        print("❌ Failed to fetch US tickers from both ETNet and Yahoo Finance.", flush=True)
         sys.exit(1)
 
     pinned_set = set(PINNED_TICKERS)
