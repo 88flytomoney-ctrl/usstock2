@@ -80,7 +80,10 @@ def fetch_us_tickers_from_etnet():
             # Secondary match: explicit ".US" suffix anywhere in links/table/script
             raw_tickers = re.findall(r'\b([A-Z]{1,5})\.US\b', html)
 
-        blacklist = {"US", "HK", "TC", "EN", "CN", "ASP", "ASPX", "HTML", "PHP", "JS", "CSS", "DIV", "SPAN"}
+        blacklist = {
+            "US", "HK", "TC", "EN", "CN", "ASP", "ASPX", "HTML",
+            "PHP", "JS", "CSS", "DIV", "SPAN", "NDX", "DJIA", "SPX", "DJI", "IXIC", "GSPC"
+        }
         seen, tickers = set(), []
         for t in raw_tickers:
             if t not in seen and t not in blacklist:
@@ -92,8 +95,10 @@ def fetch_us_tickers_from_etnet():
             print(f"✅ [AAStocks] Fallback fetched {len(tickers)} tickers: {tickers}", flush=True)
             return tickers
 
-        print(f"❌ [AAStocks] Returned 0 tickers (HTTP {resp.status_code}, len={len(html)})", flush=True)
-        print(f"   Sample HTML: {html[:500]!r}", flush=True)
+        # Debug: find AJAX/JSON endpoints or stock table links in the page
+        print("❌ [AAStocks] Found only header indices; scanning page for stock data source...", flush=True)
+        ajax_urls = re.findall(r'(?:/tc/usq/[^\s"\'<>]+|ajax[^\s"\'<>]+|json[^\s"\'<>]+)', html, re.IGNORECASE)
+        print(f"   Potential endpoints: {list(dict.fromkeys(ajax_urls))[:15]}", flush=True)
         return []
     except Exception as e:
         print(f"❌ [AAStocks] Fallback failed: {e}", flush=True)
