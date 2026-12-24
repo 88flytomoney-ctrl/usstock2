@@ -71,21 +71,29 @@ def fetch_us_tickers_from_etnet():
         resp.raise_for_status()
         html = resp.text
 
-        # Match AAStocks US quote links (e.g. symbol=NVDA, quote.aspx?symbol=NVDA.US, /quote/AAPL)
+        # Match AAStocks US ticker formats: ?s=NVDA, symbol=NVDA, /quote/NVDA, or NVDA.US
         raw_tickers = re.findall(
-            r'(?:symbol=|/quote/)([A-Z]{1,5})(?:\.US)?(?:[^A-Z0-9]|$)',
+            r'(?:[?&](?:s|symbol)=|/quote/)([A-Z]{1,5})(?:\.US)?(?:[^A-Z0-9]|$)',
             html,
         )
+        if not raw_tickers:
+            # Secondary match: explicit ".US" suffix anywhere in links/table/script
+            raw_tickers = re.findall(r'\b([A-Z]{1,5})\.US\b', html)
+
+        blacklist = {"US", "HK", "TC", "EN", "CN", "ASP", "ASPX", "HTML", "PHP", "JS", "CSS", "DIV", "SPAN"}
         seen, tickers = set(), []
         for t in raw_tickers:
-            if t not in seen:
+            if t not in seen and t not in blacklist:
                 seen.add(t)
                 tickers.append(t)
         tickers = tickers[:20]
+
         if tickers:
             print(f"✅ [AAStocks] Fallback fetched {len(tickers)} tickers: {tickers}", flush=True)
             return tickers
-        print("❌ [AAStocks] Fallback returned 0 tickers.", flush=True)
+
+        print(f"❌ [AAStocks] Returned 0 tickers (HTTP {resp.status_code}, len={len(html)})", flush=True)
+        print(f"   Sample HTML: {html[:500]!r}", flush=True)
         return []
     except Exception as e:
         print(f"❌ [AAStocks] Fallback failed: {e}", flush=True)
