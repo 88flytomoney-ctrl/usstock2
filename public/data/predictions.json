@@ -108,9 +108,9 @@
           "dateShort": "12/24",
           "close": 680.84,
           "open": 679.05,
-          "high": 683.47,
+          "high": 683.49,
           "low": 678.54,
-          "volume": 18437086,
+          "volume": 18437100,
           "volumeM": "18.44M",
           "is_predicted": false
         },
@@ -281,9 +281,9 @@
           "dateShort": "12/24",
           "close": 680.68,
           "open": 677.36,
-          "high": 680.81,
+          "high": 680.83,
           "low": 677.02,
-          "volume": 4309509,
+          "volume": 4309500,
           "volumeM": "4.31M",
           "is_predicted": false
         },
@@ -456,7 +456,7 @@
           "open": 140.02,
           "high": 143.57,
           "low": 139.88,
-          "volume": 116821516,
+          "volume": 116821500,
           "volumeM": "116.82M",
           "is_predicted": false
         },
@@ -520,7 +520,7 @@
       "recommendation": "買入"
     },
     "ANT": {
-      "name": "Anthropic, PBC",
+      "name": "Anthropic, PBC Class A Common Stock",
       "symbol": "ANT",
       "combined_data": [
         {
@@ -629,7 +629,7 @@
           "open": 154.9,
           "high": 161.87,
           "low": 154.52,
-          "volume": 104027107,
+          "volume": 104027100,
           "volumeM": "104.03M",
           "is_predicted": false
         },
@@ -802,7 +802,7 @@
           "open": 12.52,
           "high": 13.96,
           "low": 12.42,
-          "volume": 61403398,
+          "volume": 61403400,
           "volumeM": "61.4M",
           "is_predicted": false
         },
@@ -859,6 +859,179 @@
           "close": 14.75,
           "volume": 79590000,
           "volumeM": "79.6M",
+          "is_predicted": true
+        }
+      ],
+      "has_ai": true,
+      "recommendation": "買入"
+    },
+    "USAR": {
+      "name": "USA Rare Earth, Inc.",
+      "symbol": "USAR",
+      "combined_data": [
+        {
+          "date": "2026-12-11",
+          "dateShort": "12/11",
+          "close": 6.38,
+          "open": 6.55,
+          "high": 6.65,
+          "low": 6.21,
+          "volume": 17496200,
+          "volumeM": "17.5M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-14",
+          "dateShort": "12/14",
+          "close": 5.41,
+          "open": 5.5,
+          "high": 5.73,
+          "low": 5.16,
+          "volume": 53703900,
+          "volumeM": "53.7M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-15",
+          "dateShort": "12/15",
+          "close": 4.69,
+          "open": 5.25,
+          "high": 5.34,
+          "low": 4.64,
+          "volume": 39292200,
+          "volumeM": "39.29M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-16",
+          "dateShort": "12/16",
+          "close": 4.46,
+          "open": 4.83,
+          "high": 4.84,
+          "low": 4.37,
+          "volume": 28167400,
+          "volumeM": "28.17M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-17",
+          "dateShort": "12/17",
+          "close": 4.95,
+          "open": 4.79,
+          "high": 5.19,
+          "low": 4.75,
+          "volume": 33914000,
+          "volumeM": "33.91M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-18",
+          "dateShort": "12/18",
+          "close": 5.09,
+          "open": 4.76,
+          "high": 5.1,
+          "low": 4.75,
+          "volume": 25443200,
+          "volumeM": "25.44M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-21",
+          "dateShort": "12/21",
+          "close": 5.2,
+          "open": 5.24,
+          "high": 5.52,
+          "low": 5.07,
+          "volume": 24919200,
+          "volumeM": "24.92M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-22",
+          "dateShort": "12/22",
+          "close": 5.58,
+          "open": 5.24,
+          "high": 5.94,
+          "low": 5.19,
+          "volume": 61156000,
+          "volumeM": "61.16M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-23",
+          "dateShort": "12/23",
+          "close": 5.82,
+          "open": 5.97,
+          "high": 6.99,
+          "low": 5.7,
+          "volume": 161219900,
+          "volumeM": "161.22M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-24",
+          "dateShort": "12/24",
+          "close": 6.09,
+          "open": 5.32,
+          "high": 6.18,
+          "low": 5.24,
+          "volume": 53229700,
+          "volumeM": "53.23M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-25",
+          "dateShort": "🔮 12/25",
+          "open": 6.36,
+          "high": 6.5,
+          "low": 5.72,
+          "close": 5.79,
+          "volume": 22600000,
+          "volumeM": "22.6M",
+          "is_predicted": true
+        },
+        {
+          "date": "2026-12-28",
+          "dateShort": "🔮 12/28",
+          "open": 6.57,
+          "high": 6.75,
+          "low": 5.97,
+          "close": 6.01,
+          "volume": 25800000,
+          "volumeM": "25.8M",
+          "is_predicted": true
+        },
+        {
+          "date": "2026-12-29",
+          "dateShort": "🔮 12/29",
+          "open": 6.78,
+          "high": 6.98,
+          "low": 6.2,
+          "close": 6.22,
+          "volume": 28900000,
+          "volumeM": "28.9M",
+          "is_predicted": true
+        },
+        {
+          "date": "2026-12-30",
+          "dateShort": "🔮 12/30",
+          "open": 7.0,
+          "high": 7.2,
+          "low": 6.42,
+          "close": 6.43,
+          "volume": 31900000,
+          "volumeM": "31.9M",
+          "is_predicted": true
+        },
+        {
+          "date": "2026-12-31",
+          "dateShort": "🔮 12/31",
+          "open": 6.62,
+          "high": 6.81,
+          "low": 5.95,
+          "close": 6.11,
+          "volume": 171500000,
+          "volumeM": "171.5M",
           "is_predicted": true
         }
       ],
@@ -973,9 +1146,9 @@
           "dateShort": "12/24",
           "close": 87.46,
           "open": 86.46,
-          "high": 91.5,
+          "high": 91.51,
           "low": 86.44,
-          "volume": 51508155,
+          "volume": 51508200,
           "volumeM": "51.51M",
           "is_predicted": false
         },
@@ -1032,179 +1205,6 @@
           "close": 98.06,
           "volume": 55810000,
           "volumeM": "55.8M",
-          "is_predicted": true
-        }
-      ],
-      "has_ai": true,
-      "recommendation": "賣出"
-    },
-    "USAR": {
-      "name": "USA Rare Earth, Inc.",
-      "symbol": "USAR",
-      "combined_data": [
-        {
-          "date": "2026-12-11",
-          "dateShort": "12/11",
-          "close": 6.38,
-          "open": 6.55,
-          "high": 6.65,
-          "low": 6.21,
-          "volume": 17496200,
-          "volumeM": "17.5M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-14",
-          "dateShort": "12/14",
-          "close": 5.41,
-          "open": 5.5,
-          "high": 5.73,
-          "low": 5.16,
-          "volume": 53703900,
-          "volumeM": "53.7M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-15",
-          "dateShort": "12/15",
-          "close": 4.69,
-          "open": 5.25,
-          "high": 5.34,
-          "low": 4.64,
-          "volume": 39292200,
-          "volumeM": "39.29M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-16",
-          "dateShort": "12/16",
-          "close": 4.46,
-          "open": 4.83,
-          "high": 4.84,
-          "low": 4.37,
-          "volume": 28167400,
-          "volumeM": "28.17M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-17",
-          "dateShort": "12/17",
-          "close": 4.95,
-          "open": 4.79,
-          "high": 5.19,
-          "low": 4.75,
-          "volume": 33914000,
-          "volumeM": "33.91M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-18",
-          "dateShort": "12/18",
-          "close": 5.09,
-          "open": 4.76,
-          "high": 5.1,
-          "low": 4.75,
-          "volume": 25443200,
-          "volumeM": "25.44M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-21",
-          "dateShort": "12/21",
-          "close": 5.2,
-          "open": 5.24,
-          "high": 5.52,
-          "low": 5.07,
-          "volume": 24919200,
-          "volumeM": "24.92M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-22",
-          "dateShort": "12/22",
-          "close": 5.58,
-          "open": 5.24,
-          "high": 5.94,
-          "low": 5.19,
-          "volume": 61156000,
-          "volumeM": "61.16M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-23",
-          "dateShort": "12/23",
-          "close": 5.82,
-          "open": 5.97,
-          "high": 6.99,
-          "low": 5.7,
-          "volume": 161219900,
-          "volumeM": "161.22M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-24",
-          "dateShort": "12/24",
-          "close": 6.09,
-          "open": 5.32,
-          "high": 6.18,
-          "low": 5.24,
-          "volume": 53229726,
-          "volumeM": "53.23M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-25",
-          "dateShort": "🔮 12/25",
-          "open": 6.36,
-          "high": 6.5,
-          "low": 5.72,
-          "close": 5.79,
-          "volume": 22600000,
-          "volumeM": "22.6M",
-          "is_predicted": true
-        },
-        {
-          "date": "2026-12-28",
-          "dateShort": "🔮 12/28",
-          "open": 6.57,
-          "high": 6.75,
-          "low": 5.97,
-          "close": 6.01,
-          "volume": 25800000,
-          "volumeM": "25.8M",
-          "is_predicted": true
-        },
-        {
-          "date": "2026-12-29",
-          "dateShort": "🔮 12/29",
-          "open": 6.78,
-          "high": 6.98,
-          "low": 6.2,
-          "close": 6.22,
-          "volume": 28900000,
-          "volumeM": "28.9M",
-          "is_predicted": true
-        },
-        {
-          "date": "2026-12-30",
-          "dateShort": "🔮 12/30",
-          "open": 7.0,
-          "high": 7.2,
-          "low": 6.42,
-          "close": 6.43,
-          "volume": 31900000,
-          "volumeM": "31.9M",
-          "is_predicted": true
-        },
-        {
-          "date": "2026-12-31",
-          "dateShort": "🔮 12/31",
-          "open": 6.62,
-          "high": 6.81,
-          "low": 5.95,
-          "close": 6.11,
-          "volume": 171500000,
-          "volumeM": "171.5M",
           "is_predicted": true
         }
       ],
@@ -1318,10 +1318,10 @@
           "date": "2026-12-24",
           "dateShort": "12/24",
           "close": 155.15,
-          "open": 156.46,
+          "open": 156.47,
           "high": 157.2,
           "low": 154.9,
-          "volume": 44347471,
+          "volume": 44347500,
           "volumeM": "44.35M",
           "is_predicted": false
         },
@@ -1494,7 +1494,7 @@
           "open": 4.84,
           "high": 5.28,
           "low": 4.62,
-          "volume": 40495148,
+          "volume": 40495100,
           "volumeM": "40.5M",
           "is_predicted": false
         },
@@ -1667,7 +1667,7 @@
           "open": 57.61,
           "high": 58.18,
           "low": 56.53,
-          "volume": 39582188,
+          "volume": 39582200,
           "volumeM": "39.58M",
           "is_predicted": false
         },
@@ -1728,7 +1728,7 @@
         }
       ],
       "has_ai": true,
-      "recommendation": "買入"
+      "recommendation": "賣出"
     },
     "MSTR": {
       "name": "Strategy Inc",
@@ -1838,9 +1838,9 @@
           "dateShort": "12/24",
           "close": 65.9,
           "open": 63.86,
-          "high": 66.32,
+          "high": 66.33,
           "low": 62.51,
-          "volume": 34265664,
+          "volume": 34265700,
           "volumeM": "34.27M",
           "is_predicted": false
         },
@@ -2013,7 +2013,7 @@
           "open": 2.69,
           "high": 2.78,
           "low": 2.69,
-          "volume": 32835061,
+          "volume": 32835100,
           "volumeM": "32.84M",
           "is_predicted": false
         },
@@ -2186,7 +2186,7 @@
           "open": 13.69,
           "high": 13.94,
           "low": 13.37,
-          "volume": 31813813,
+          "volume": 31813800,
           "volumeM": "31.81M",
           "is_predicted": false
         },
@@ -2359,7 +2359,7 @@
           "open": 55.67,
           "high": 58.08,
           "low": 54.9,
-          "volume": 27062434,
+          "volume": 27062400,
           "volumeM": "27.06M",
           "is_predicted": false
         },
@@ -2532,7 +2532,7 @@
           "open": 2.64,
           "high": 2.66,
           "low": 2.6,
-          "volume": 25774804,
+          "volume": 25774800,
           "volumeM": "25.77M",
           "is_predicted": false
         },
@@ -2593,7 +2593,7 @@
         }
       ],
       "has_ai": true,
-      "recommendation": "賣出"
+      "recommendation": "買入"
     },
     "SOFI": {
       "name": "SoFi Technologies, Inc.",
@@ -2705,7 +2705,7 @@
           "open": 13.4,
           "high": 13.49,
           "low": 13.3,
-          "volume": 23643562,
+          "volume": 23643600,
           "volumeM": "23.64M",
           "is_predicted": false
         },
@@ -2766,7 +2766,7 @@
         }
       ],
       "has_ai": true,
-      "recommendation": "買入"
+      "recommendation": "賣出"
     },
     "WULF": {
       "name": "TeraWulf Inc.",
@@ -2878,7 +2878,7 @@
           "open": 10.4,
           "high": 10.76,
           "low": 10.35,
-          "volume": 22061798,
+          "volume": 22061800,
           "volumeM": "22.06M",
           "is_predicted": false
         },
@@ -3051,7 +3051,7 @@
           "open": 37.65,
           "high": 41.9,
           "low": 36.8,
-          "volume": 23143855,
+          "volume": 23143900,
           "volumeM": "23.14M",
           "is_predicted": false
         },
@@ -3224,7 +3224,7 @@
           "open": 3.78,
           "high": 3.97,
           "low": 3.77,
-          "volume": 19827753,
+          "volume": 19827800,
           "volumeM": "19.83M",
           "is_predicted": false
         },
@@ -3397,7 +3397,7 @@
           "open": 13.31,
           "high": 13.54,
           "low": 13.29,
-          "volume": 19719342,
+          "volume": 19719300,
           "volumeM": "19.72M",
           "is_predicted": false
         },
@@ -3459,6 +3459,179 @@
       ],
       "has_ai": true,
       "recommendation": "賣出"
+    },
+    "F": {
+      "name": "Ford Motor Company",
+      "symbol": "F",
+      "combined_data": [
+        {
+          "date": "2026-12-11",
+          "dateShort": "12/11",
+          "close": 11.67,
+          "open": 11.51,
+          "high": 11.89,
+          "low": 11.49,
+          "volume": 54769400,
+          "volumeM": "54.77M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-14",
+          "dateShort": "12/14",
+          "close": 11.58,
+          "open": 11.92,
+          "high": 11.92,
+          "low": 11.51,
+          "volume": 48558900,
+          "volumeM": "48.56M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-15",
+          "dateShort": "12/15",
+          "close": 11.37,
+          "open": 11.62,
+          "high": 11.65,
+          "low": 11.32,
+          "volume": 55081200,
+          "volumeM": "55.08M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-16",
+          "dateShort": "12/16",
+          "close": 11.43,
+          "open": 11.26,
+          "high": 11.54,
+          "low": 11.2,
+          "volume": 55272900,
+          "volumeM": "55.27M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-17",
+          "dateShort": "12/17",
+          "close": 11.61,
+          "open": 11.48,
+          "high": 11.72,
+          "low": 11.37,
+          "volume": 43677400,
+          "volumeM": "43.68M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-18",
+          "dateShort": "12/18",
+          "close": 11.86,
+          "open": 11.61,
+          "high": 11.94,
+          "low": 11.57,
+          "volume": 72784600,
+          "volumeM": "72.78M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-21",
+          "dateShort": "12/21",
+          "close": 12.5,
+          "open": 11.97,
+          "high": 12.56,
+          "low": 11.94,
+          "volume": 67911500,
+          "volumeM": "67.91M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-22",
+          "dateShort": "12/22",
+          "close": 12.52,
+          "open": 12.53,
+          "high": 12.59,
+          "low": 12.39,
+          "volume": 42085100,
+          "volumeM": "42.09M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-23",
+          "dateShort": "12/23",
+          "close": 12.59,
+          "open": 12.59,
+          "high": 12.72,
+          "low": 12.54,
+          "volume": 33857900,
+          "volumeM": "33.86M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-24",
+          "dateShort": "12/24",
+          "close": 12.75,
+          "open": 12.62,
+          "high": 12.83,
+          "low": 12.56,
+          "volume": 19567500,
+          "volumeM": "19.57M",
+          "is_predicted": false
+        },
+        {
+          "date": "2026-12-25",
+          "dateShort": "🔮 12/25",
+          "open": 12.75,
+          "high": 12.94,
+          "low": 12.6,
+          "close": 12.86,
+          "volume": 13280000,
+          "volumeM": "13.3M",
+          "is_predicted": true
+        },
+        {
+          "date": "2026-12-28",
+          "dateShort": "🔮 12/28",
+          "open": 12.87,
+          "high": 13.05,
+          "low": 12.62,
+          "close": 12.97,
+          "volume": 12990000,
+          "volumeM": "13.0M",
+          "is_predicted": true
+        },
+        {
+          "date": "2026-12-29",
+          "dateShort": "🔮 12/29",
+          "open": 12.99,
+          "high": 13.16,
+          "low": 12.64,
+          "close": 13.08,
+          "volume": 12700000,
+          "volumeM": "12.7M",
+          "is_predicted": true
+        },
+        {
+          "date": "2026-12-30",
+          "dateShort": "🔮 12/30",
+          "open": 13.11,
+          "high": 13.27,
+          "low": 12.66,
+          "close": 13.19,
+          "volume": 12410000,
+          "volumeM": "12.4M",
+          "is_predicted": true
+        },
+        {
+          "date": "2026-12-31",
+          "dateShort": "🔮 12/31",
+          "open": 13.23,
+          "high": 13.38,
+          "low": 12.68,
+          "close": 13.3,
+          "volume": 12120000,
+          "volumeM": "12.1M",
+          "is_predicted": true
+        }
+      ],
+      "has_ai": true,
+      "recommendation": "買入"
     },
     "STLA": {
       "name": "Stellantis N.V.",
@@ -3570,7 +3743,7 @@
           "open": 3.17,
           "high": 3.23,
           "low": 3.16,
-          "volume": 19044745,
+          "volume": 19044700,
           "volumeM": "19.04M",
           "is_predicted": false
         },
@@ -3632,179 +3805,6 @@
       ],
       "has_ai": true,
       "recommendation": "買入"
-    },
-    "AAL": {
-      "name": "American Airlines Group Inc.",
-      "symbol": "AAL",
-      "combined_data": [
-        {
-          "date": "2026-12-11",
-          "dateShort": "12/11",
-          "close": 12.92,
-          "open": 12.45,
-          "high": 13.07,
-          "low": 12.26,
-          "volume": 89948900,
-          "volumeM": "89.95M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-14",
-          "dateShort": "12/14",
-          "close": 12.72,
-          "open": 12.96,
-          "high": 13.05,
-          "low": 12.64,
-          "volume": 55728900,
-          "volumeM": "55.73M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-15",
-          "dateShort": "12/15",
-          "close": 12.48,
-          "open": 12.93,
-          "high": 12.97,
-          "low": 12.46,
-          "volume": 44188200,
-          "volumeM": "44.19M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-16",
-          "dateShort": "12/16",
-          "close": 12.01,
-          "open": 12.38,
-          "high": 12.4,
-          "low": 11.93,
-          "volume": 34131700,
-          "volumeM": "34.13M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-17",
-          "dateShort": "12/17",
-          "close": 12.01,
-          "open": 11.94,
-          "high": 12.02,
-          "low": 11.8,
-          "volume": 37306500,
-          "volumeM": "37.31M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-18",
-          "dateShort": "12/18",
-          "close": 12.35,
-          "open": 12.02,
-          "high": 12.53,
-          "low": 11.97,
-          "volume": 52408900,
-          "volumeM": "52.41M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-21",
-          "dateShort": "12/21",
-          "close": 12.15,
-          "open": 12.42,
-          "high": 12.45,
-          "low": 12.15,
-          "volume": 32537600,
-          "volumeM": "32.54M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-22",
-          "dateShort": "12/22",
-          "close": 12.03,
-          "open": 11.97,
-          "high": 12.08,
-          "low": 11.84,
-          "volume": 33932200,
-          "volumeM": "33.93M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-23",
-          "dateShort": "12/23",
-          "close": 12.28,
-          "open": 12.24,
-          "high": 12.28,
-          "low": 12.06,
-          "volume": 32653600,
-          "volumeM": "32.65M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-24",
-          "dateShort": "12/24",
-          "close": 12.32,
-          "open": 12.29,
-          "high": 12.44,
-          "low": 12.22,
-          "volume": 18537409,
-          "volumeM": "18.54M",
-          "is_predicted": false
-        },
-        {
-          "date": "2026-12-25",
-          "dateShort": "🔮 12/25",
-          "open": 12.09,
-          "high": 12.12,
-          "low": 11.8,
-          "close": 12.02,
-          "volume": 30870000,
-          "volumeM": "30.9M",
-          "is_predicted": true
-        },
-        {
-          "date": "2026-12-28",
-          "dateShort": "🔮 12/28",
-          "open": 12.01,
-          "high": 12.04,
-          "low": 11.68,
-          "close": 11.94,
-          "volume": 29990000,
-          "volumeM": "30.0M",
-          "is_predicted": true
-        },
-        {
-          "date": "2026-12-29",
-          "dateShort": "🔮 12/29",
-          "open": 11.93,
-          "high": 11.96,
-          "low": 11.56,
-          "close": 11.86,
-          "volume": 29110000,
-          "volumeM": "29.1M",
-          "is_predicted": true
-        },
-        {
-          "date": "2026-12-30",
-          "dateShort": "🔮 12/30",
-          "open": 11.85,
-          "high": 11.88,
-          "low": 11.44,
-          "close": 11.78,
-          "volume": 28230000,
-          "volumeM": "28.2M",
-          "is_predicted": true
-        },
-        {
-          "date": "2026-12-31",
-          "dateShort": "🔮 12/31",
-          "open": 12.59,
-          "high": 12.54,
-          "low": 12.46,
-          "close": 12.69,
-          "volume": 14460000,
-          "volumeM": "14.5M",
-          "is_predicted": true
-        }
-      ],
-      "has_ai": true,
-      "recommendation": "賣出"
     }
   },
   "indices": {
